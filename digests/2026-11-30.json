@@ -1,0 +1,123 @@
+[
+  {
+    "slug": "alchaincyf-huashu-design",
+    "name": "huashu-design",
+    "primary_url": "https://github.com/alchaincyf/huashu-design",
+    "hook": "HTML-native design skill for Claude Code with 92 built-in styles across web, PPT, infographic, app, and Xiaohongshu categories — 31.3k stars, 3.3k forks. Describe a brief in one sentence and the skill proposes six visual directions; pick three to develop into full deliverables including App Store promo images, editable PPTX decks, and animations. MIT-licensed since May 2026.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add alchaincyf/huashu-design"
+  },
+  {
+    "slug": "google-elephant-goldfish-model",
+    "name": "Elephant Goldfish Model",
+    "primary_url": "https://github.com/google/elephant-goldfish-model",
+    "hook": "Open-source plugin from Google's GitHub org (24.2k stars, Apache 2.0) that splits software design into two roles: an Elephant agent that holds full project context and drafts the spec, and fresh Goldfish reviewers that read it cold to surface unstated assumptions. The model keeps humans in the loop for trade-off decisions before any implementation begins. Install takes two commands and works with Claude Code, Codex, and Antigravity CLI.",
+    "categories": ["design", "plugin"],
+    "install": "claude plugin marketplace add google/elephant-goldfish-model\nclaude plugin install egm@egm"
+  },
+  {
+    "slug": "anthropic-skills-over-mcp-nov24",
+    "name": "Skills over MCP + Tasks GA",
+    "primary_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "secondary_urls": ["https://dev.to/raxxostudios/claude-code-21332-lets-mcp-servers-ship-their-own-skills-26gg", "https://cryptobriefing.com/anthropic-skills-over-mcp-claude-beta/"],
+    "hook": "Anthropic's November 24 release (Claude Code 2.1.332) puts Skills over MCP into public beta: MCP servers now bundle Agent Skills alongside their tools, so Shopify, HubSpot, and Atlassian workflows load in context automatically with no separate install. Tasks hit general availability — servers can run full agent loops in the background and hand results back — and Elicitation (server-pause-to-ask-user forms) is also GA for Pro/Max/Ultra. VS Code 1.147 shipped the same feature 7 days later.",
+    "categories": ["mcp", "skills", "anthropic"],
+    "install": "See README"
+  },
+  {
+    "slug": "thedotmack-claude-mem",
+    "name": "claude-mem",
+    "primary_url": "https://github.com/thedotmack/claude-mem",
+    "hook": "Persistent context across sessions for every agent — 120.8k stars, Nov 30 update. It records what an agent did during a session, uses AI to compress those records into durable observations, and reinjects relevant context at the start of future sessions. Install is one command; the README warns that the npm global install only adds the library and skips the plugin hooks and worker service.",
+    "categories": ["memory", "plugin"],
+    "install": "npx claude-mem install"
+  },
+  {
+    "slug": "egonex-ai-understand-anything",
+    "name": "Understand Anything",
+    "primary_url": "https://github.com/Egonex-AI/Understand-Anything",
+    "hook": "Turns any codebase, knowledge base, or doc set into an interactive knowledge graph you can explore, search, and query — 95k stars, 8.1k forks. A multi-agent pipeline maps files, functions, classes, and dependencies, then renders them in a browsable dashboard inside Claude Code. Updated Nov 25.",
+    "categories": ["productivity", "plugin"],
+    "install": "/plugin marketplace add Egonex-AI/Understand-Anything\n/plugin install understand-anything"
+  },
+  {
+    "slug": "ayghri-i-have-adhd",
+    "name": "i-have-adhd",
+    "primary_url": "https://github.com/ayghri/i-have-adhd",
+    "hook": "Claude Code plugin (63.1k stars, Nov 29) that makes every agent response ADHD-friendly: leads with the action, numbers multi-step tasks, and strips out greetings, closers, and filler. Ships a `.claude-plugin` directory and installs across Claude Code, Codex, Cursor, Gemini, and Qwen. One Reddit post calling this the best zero-config quality-of-life plugin of the month drove a surge in forks.",
+    "categories": ["productivity", "plugin"],
+    "install": "See README (INSTALL.md)"
+  },
+  {
+    "slug": "coreyhaines31-marketingskills",
+    "name": "marketingskills",
+    "primary_url": "https://github.com/coreyhaines31/marketingskills",
+    "hook": "Community-built collection of ~50 marketing skills for Claude Code and AI agents — 63.6k stars, Nov 26 update. Skills cover CRO, copywriting, SEO, analytics, email, paid ads, and sales/RevOps. The repo discloses that Verified Partners fund the project and says they don't influence the core skill recommendations. MIT licensed.",
+    "categories": ["skills", "marketing"],
+    "install": "npx skills add coreyhaines31/marketingskills"
+  },
+  {
+    "slug": "k-dense-ai-scientific-agent-skills",
+    "name": "Scientific Agent Skills",
+    "primary_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "hook": "177 agent skills and 100+ scientific database integrations that turn any AI agent into an AI Scientist — 59.1k stars. Coverage spans biology, chemistry, medicine, physics, engineering, and data analysis; named integrations include RDKit, Scanpy, and ChEMBL. Follows the open Agent Skills standard and works with Cursor, Claude Code, Codex, and others. MIT licensed with per-skill licensing.",
+    "categories": ["skills", "research"],
+    "install": "npx skills add K-Dense-AI/scientific-agent-skills"
+  },
+  {
+    "slug": "obsidianmd-obsidian-skills",
+    "name": "Obsidian Skills (official)",
+    "primary_url": "https://github.com/obsidianmd/obsidian-skills",
+    "hook": "Official skills from the obsidianmd GitHub org (55.3k stars, 3.9k forks) teaching agents to work with Obsidian and open formats: Obsidian-flavored Markdown, Bases, JSON Canvas, the Obsidian CLI, Obsidian Headless sync, Defuddle web-page extraction, and Knap template rendering. Updated Nov 26. Works as an official plugin for Claude, ChatGPT, Dots, Cursor, Grok Bot, Hermes, and Kiro.",
+    "categories": ["skills", "productivity"],
+    "install": "claude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills"
+  },
+  {
+    "slug": "alchaincyf-nuwa-skill",
+    "name": "Nuwa Skill",
+    "primary_url": "https://github.com/alchaincyf/nuwa-skill",
+    "hook": "Agent Skill that distills how a real person thinks — mental models, decision heuristics, expression style — into a reusable perspective. 39.4k stars; ships pre-built skills for Munger, Feynman, and Naval out of the box. Works across 50+ AI runtimes and installs in one npx command. Last updated Nov 21.",
+    "categories": ["skills", "productivity"],
+    "install": "npx skills add alchaincyf/nuwa-skill"
+  },
+  {
+    "slug": "voltagent-awesome-agent-skills",
+    "name": "awesome-agent-skills",
+    "primary_url": "https://github.com/VoltAgent/awesome-agent-skills",
+    "hook": "Curated list of 1,000+ agent skills vetted for quality — 37.7k stars, Nov 29 update. Focuses on skills used by real engineering teams rather than bulk-generated ones, and covers Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, and Windsurf. MIT licensed.",
+    "categories": ["skills"],
+    "install": "See README"
+  },
+  {
+    "slug": "nanocoai-nanoclaw",
+    "name": "nanoclaw",
+    "primary_url": "https://github.com/nanocoai/nanoclaw",
+    "hook": "Self-hosted, always-on AI assistant that runs each agent in its own Docker container and lets you talk to it from Slack, WhatsApp, Telegram, or Discord — 31.2k stars, Nov 30. Uses the Claude Agent SDK by default and supports Claude Code, Codex, Cursor, and OpenCode as the harness. Skills are written in `.claude/skills/` and activated with slash commands.",
+    "categories": ["productivity", "plugin"],
+    "install": "git clone https://github.com/nanocoai/nanoclaw.git && cd nanoclaw && bash nanoclaw.sh"
+  },
+  {
+    "slug": "othmanadi-planning-with-files",
+    "name": "planning-with-files",
+    "primary_url": "https://github.com/OthmanAdi/planning-with-files",
+    "hook": "File-based planning skill that keeps an agent's task plan, findings, and progress in three markdown files so it can fully recover after a /clear, context compaction, or crash — 28.3k stars, v3.29.3, Nov 28. Hooks re-inject the plan each turn, and an optional completion gate holds the agent until the plan reports done. Earned a Trendshift #1 Repository of the Day badge in January 2026 and has held activity since.",
+    "categories": ["skills", "productivity"],
+    "install": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g"
+  },
+  {
+    "slug": "internet-court-skill",
+    "name": "Internet Court Skill",
+    "primary_url": "https://github.com/internet-court/internet-court-skill",
+    "hook": "Trust layer for agent-to-agent commerce: escrow, dispute resolution, and identity verification baked into a Claude Code skill — 7.2k stars, launched Nov 24 alongside Skills over MCP beta. As agents start executing real transactions autonomously, this skill adds a court-style arbitration layer before money or access changes hands.",
+    "categories": ["skills", "mcp"],
+    "install": "See README"
+  },
+  {
+    "slug": "tradermonty-claude-trading-skills",
+    "name": "Claude Trading Skills",
+    "primary_url": "https://github.com/tradermonty/claude-trading-skills",
+    "hook": "Risk-gated stock trading toolkit for Claude Code — AlphaSignal reports ~3.8k stars with a full catalog of equity trader workflows. Skills include US stock analysis, trader memory core, and a trading-skills navigator. Risk gates require explicit confirmation before any order-related action executes.",
+    "categories": ["skills", "finance"],
+    "install": "See README"
+  }
+]
