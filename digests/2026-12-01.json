@@ -1,0 +1,138 @@
+[
+  {
+    "slug": "claude-code-2-1-333",
+    "name": "Claude Code 2.1.333 — 30-Day Tasks, Workflow Stop-One, 163 Fixes",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Anthropic shipped 2.1.333 on Nov 30 — the biggest patch of the month: 32 improvements and 163 bug fixes. Highlights: scheduled tasks now run up to 30 days (up from 7), you can stop one workflow agent while the rest keep running, `/code-review` follows a root `REVIEW.md` on the default branch, and a new Built-in plugin tab lists org-locked and optional built-ins. OpenTelemetry mods can now emit `claude_code.plugin_event` records. VS Code gains a `claudeCode.newLook` preview setting and voice dictation timeout rises from 15 to 60 seconds. `computer-use` becomes a reserved skill name on Mac.",
+    "categories": ["official", "cost"],
+    "install": "claude update"
+  },
+  {
+    "slug": "cathrynlavery-diagram-design",
+    "name": "diagram-design — Editorial Diagrams Without Figma",
+    "primary_url": "https://github.com/cathrynlavery/diagram-design",
+    "secondary_urls": ["https://blockchain.news/news/cathrynlavery-diagram-design-github-surge"],
+    "recurring_note": "↑ Day 4 — ~76.2k stars (up from 72.7k Nov 25 and ~60k Nov 28); still the fastest-rising skill in the ecosystem this week.",
+    "hook": "cathrynlavery/diagram-design is at ~76.2k stars and still accelerating — a 16k-star gain since Nov 28. It generates editorial-quality diagrams as fully self-contained HTML/SVG across 52 types (flow charts, system maps, comparison tables, timelines, and more) using typographic rules and brand colours from the project's design context. No Figma, no external renderer, no cloud. By BestSelf.co founder Cathryn Lavery. MIT-licensed.",
+    "categories": ["design", "skill"],
+    "install": "/plugin marketplace add cathrynlavery/diagram-design && /plugin install diagram-design@diagram-design"
+  },
+  {
+    "slug": "charlesdove977-claude-x-jev",
+    "name": "claude-x-jev — 408× Cheaper Decisions Inside Claude Code",
+    "primary_url": "https://github.com/charlesdove977/claude-x-jev",
+    "recurring_note": "↑ Day 3 — steady installs from cost-conscious teams.",
+    "hook": "Free MIT skill by @charlieautomates that pairs Claude with Jev, TypeSafe's tiny decision model (OpenRouter), to cut per-decision cost by 408× versus Opus. Jev handles fast, typed single-label tasks (choice, yes/no, score) at 0.3 s and $0.01 per 216 items; Claude keeps reading, writing, and judgment. Ships 13 slash commands including /jev-classify, /jev-route, /jev-gate (a PreToolUse hook), and /jev-watch for cron/n8n — plus 6 built-in presets (email-triage, lead-qualify, draft-verify). Requires a ~$5 OpenRouter API key.",
+    "categories": ["cost", "skill"],
+    "install": "npx claude-x-jev install --with-commands",
+    "creator_buzz": ["@charlieautomates"]
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers",
+    "primary_url": "https://github.com/obra/superpowers",
+    "recurring_note": "↑ Day 12 — ~310k stars; sustained daily growth, one of the top overall gainers in the ecosystem.",
+    "hook": "Complete software-development methodology for coding agents, built by Jesse Vincent and Prime Radiant. ~310k stars. A composable set of skills covering the full dev lifecycle — planning, implementation, review, and ship. Available directly from the official Anthropic plugin marketplace; also supports Gemini CLI, Codex, Cursor, Factory Droid, and Pi. MIT-licensed.",
+    "categories": ["skill", "workflow"],
+    "install": "/plugin install superpowers@claude-plugins-official"
+  },
+  {
+    "slug": "addyosmani-agent-skills",
+    "name": "Addy Osmani's Agent Skills — 24 Production Skills, 106k Stars",
+    "primary_url": "https://github.com/addyosmani/agent-skills",
+    "recurring_note": "↑ Day 4 — 106k+ stars; continued organic growth from Google engineering community.",
+    "hook": "Google Chrome's engineering lead Addy Osmani open-sourced his personal agent-skills repo — 24 production-grade skills encoding Google-calibre engineering practices directly into AI coding agents. At 106k+ stars it is one of the most-starred Claude Code skill repositories. Covers code-review, systematic debugging, structured planning, accessibility auditing, performance profiling, and more. Cross-agent (Claude Code, Codex, Cursor, Antigravity); listed in the official Anthropic marketplace.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add addyosmani/agent-skills"
+  },
+  {
+    "slug": "christian-katzmann-app-it",
+    "name": "app-it — Turn Any Local Web Project (or Artifact) into a Mac App",
+    "primary_url": "https://github.com/Christian-Katzmann/app-it",
+    "recurring_note": "↑ Day 3 — steady installs following Nov 29 coverage.",
+    "hook": "Claude Code plugin that wraps a local Vite/React/SvelteKit/Next/static project — or any hosted URL including published Claude Artifacts — into a macOS Dock-launchable .app without Electron, Tauri, or a rewrite. Uses a native Swift WebKit shell (Chrome fallback). Builds universal arm64/x86_64 ad-hoc-signed bundles with generated icons; additive, fully reversible. 217 stars. Windows beta available. MIT, no telemetry.",
+    "categories": ["productivity", "skill"],
+    "install": "claude plugin marketplace add Christian-Katzmann/app-it && claude plugin install app-it@app-it"
+  },
+  {
+    "slug": "jeffallan-claude-skills",
+    "name": "jeffallan/claude-skills — 71 Fullstack Skills, v0.5.0 Spec-Driven Workflow",
+    "primary_url": "https://github.com/Jeffallan/claude-skills",
+    "recurring_note": "↑ Day 3 — 12.6k stars, steady post-v0.5.0 adoption.",
+    "hook": "jeffallan/claude-skills has 12.6k stars and v0.5.0 ships a full spec-driven development workflow: rough idea → approved ticket → Markdown spec in the repo → test-first build → merged PR. Ships 71 skills across 12 categories with 393 reference files. New this release: unattended \"goal runs\" (Claude works through a spec without check-ins), a codebase intake command that pins current behaviour in characterisation tests, and adapters for Jira, GitHub Issues, Linear, and GitHub Projects. MIT-licensed.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add jeffallan/claude-skills && /plugin install fullstack-dev-skills@fullstack-dev-skills"
+  },
+  {
+    "slug": "alirezarezvani-claude-skills",
+    "name": "alirezarezvani/claude-skills",
+    "primary_url": "https://github.com/alirezarezvani/claude-skills",
+    "recurring_note": "↑ Day 10 — 30.6k-star mega-collection; steady community adoption.",
+    "hook": "30.6k-star mega-collection of 434 Claude Code skills and plugins covering engineering, marketing, product, compliance, C-level advisory, research, business operations, and productivity. Cross-compatible with Claude Code, Codex, Gemini CLI, Cursor, and 8+ other coding agents. Ships a security auditor for vetting third-party skills before installation.",
+    "categories": ["skills", "agent"],
+    "install": "/plugin marketplace add alirezarezvani/claude-skills && /plugin install engineering-skills@claude-code-skills"
+  },
+  {
+    "slug": "travisjneuman-dot-claude",
+    "name": "travisjneuman/.claude",
+    "primary_url": "https://github.com/travisjneuman/.claude",
+    "recurring_note": "↑ Day 5 — steady adoption. November release added skills-only plugin path.",
+    "hook": "Drop-in ~/.claude config with 183 skills, 10 agents, 29 commands, 7 hooks, and 86 marketplace repos. November 2026 release added a skills-only plugin path so you can install just domain bundles without hooks and settings; guard hooks now cover PowerShell; long skills split into leaner overviews backed by references/ files. MIT, no telemetry.",
+    "categories": ["toolkit", "skills"],
+    "install": "/plugin marketplace add travisjneuman/.claude && /plugin install tjn-skills@tjn-claude"
+  },
+  {
+    "slug": "google-labs-stitch-skills",
+    "name": "Stitch Skills (Google Labs) — Agent Skills Bridge for Design-to-Code",
+    "primary_url": "https://github.com/google-labs-code/stitch-skills",
+    "recurring_note": "↑ Day 4 — steady installs post-launch.",
+    "hook": "Google Labs' official agent-skills library for the Stitch MCP server. Covers UI design, design-system synthesis, and design-to-code conversion — every skill operation is an MCP call into the Stitch backend. Works across Claude Code, Codex, Cursor, Gemini CLI, and OpenCode. ~8k stars. The main entry point, stitch-design, synthesises design systems from prompts and turns them into visual requirements. NOTE: maintainers warn skills have inter-dependencies; selective installs need dependencies included.",
+    "categories": ["design", "mcp"],
+    "install": "claude plugin marketplace add google-labs-code/stitch-skills"
+  },
+  {
+    "slug": "mcp-experimental-ext-skills",
+    "name": "modelcontextprotocol/experimental-ext-skills",
+    "primary_url": "https://github.com/modelcontextprotocol/experimental-ext-skills",
+    "recurring_note": "↑ Day 5 — 840-star official reference for MCP Skills (SEP-2640).",
+    "hook": "Official MCP Skills extension reference implementation (SEP-2640), maintained by the Skills Over MCP Working Group. Provides TypeScript types, JSON Schema 2020-12, and machine-verified spec examples — the canonical starting point for any MCP server author wanting tools to ship bundled skills to Claude Code 2.1.332+ and VS Code. The companion v2.1.332 release added a PreSkillShellCommand hook event that can refuse a skill's inline shell commands as it loads.",
+    "categories": ["mcp", "skills"],
+    "install": "See README"
+  },
+  {
+    "slug": "mvanhorn-last30days",
+    "name": "last30days-skill",
+    "primary_url": "https://github.com/mvanhorn/last30days-skill",
+    "recurring_note": "↑ Day 17 — 75.6k stars; long-running #1 trending Claude Code skill by weekly star growth.",
+    "hook": "Research skill that queries 30+ sources in parallel (Reddit, HN, YouTube, X, Polymarket, GitHub, arXiv, Bluesky, DEV.to, Yahoo Finance, LinkedIn, Threads, TikTok, local files) and ranks results by engagement — upvotes, views, prediction-market volume — not SEO. Zero-config for Reddit, HN, Polymarket, and GitHub.",
+    "categories": ["skill", "workflow"],
+    "install": "/plugin marketplace add mvanhorn/last30days-skill && /plugin install last30days"
+  },
+  {
+    "slug": "elementalsouls-claude-bughunter",
+    "name": "Claude-BugHunter (elementalsouls)",
+    "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "recurring_note": "↑ Day 17 — 24.2k stars total; sustained security-community adoption.",
+    "hook": "Authorized bug-bounty and red-team skill bundle: 83 skills and 15 slash commands grounded in 681 disclosed HackerOne report patterns. Covers web-app (XSS, SQLi, SSRF, IDOR, SSTI), enterprise platforms (M365/Entra, Okta, vCenter), and recon/OSINT. For authorized targets only. Ships a cbh standalone CLI (pipx install) and a Claude Code plugin path.",
+    "categories": ["skill"],
+    "install": "/plugin marketplace add elementalsouls/Claude-BugHunter && /plugin install claude-bughunter@elementalsouls"
+  },
+  {
+    "slug": "glebis-claude-skills",
+    "name": "glebis/claude-skills",
+    "primary_url": "https://github.com/glebis/claude-skills",
+    "recurring_note": "↑ Day 5 — 416 stars; active new skill batch added this week.",
+    "hook": "416-star curated collection of 100+ agent skills covering meetings (Fathom/Granola/Zoom), research (Firecrawl/Obsidian), media (GPT Image/ElevenLabs TTS), dev workflows, and business ops. Latest batch adds kinetic-ad (vertical kinetic-type video ads), sops-mesh (cross-machine SOPS secrets sharing), pii-pdf (local PDF PII detection and redaction), bridgework (stack audit + tool canvas), luma-event, and app-map.",
+    "categories": ["skills", "productivity"],
+    "install": "claude plugin marketplace add glebis/claude-skills && claude plugin install tdd@glebis-skills"
+  },
+  {
+    "slug": "rdmgator12-awesome-claude-plugins",
+    "name": "rdmgator12/awesome-claude-plugins",
+    "primary_url": "https://github.com/rdmgator12/awesome-claude-plugins",
+    "recurring_note": "↑ Day 5 — 535-entry directory, updated Nov 22 with net +12 entries.",
+    "hook": "Community-maintained CC0 directory of all 535 official Anthropic Claude plugins, updated Nov 22 with a net +12 additions. New entries include Claude for Manufacturing, a KYC operations bundle, Cortex AppSec, Opsera DevSecOps, AWS Continuum, and RingCentral. 331 plugins run in Claude Code and 468 in Cowork; each entry shows categories, install commands, and Anthropic-verified badges.",
+    "categories": ["directory"],
+    "install": "See README"
+  }
+]
