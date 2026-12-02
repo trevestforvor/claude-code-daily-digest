@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "dembrandt-dembrandt-skills",
+    "name": "Dembrandt Design Skills",
+    "primary_url": "https://github.com/dembrandt/dembrandt-skills",
+    "hook": "45 production-ready UX and design-system skills packaged as a Claude Code plugin: brand identity, design tokens, layout, components, and a full six-stage UX review with a WCAG 2.2 AA accessibility gate baked in. 251 GitHub stars; skills load on demand so they don't burn tokens on unrelated tasks.",
+    "categories": ["design"],
+    "install": "npx skills add dembrandt/dembrandt-skills --all"
+  },
+  {
+    "slug": "graphify-labs-graphify",
+    "name": "Graphify",
+    "primary_url": "https://github.com/Graphify-Labs/graphify",
+    "hook": "YC S26 tool that turns any codebase into a queryable knowledge graph using local deterministic AST parsing — no LLM, no data leaves your machine. Type `/graphify` in Claude Code and it maps your project; query, path, and explain commands work against the graph. 156k GitHub stars, recently updated Nov 28, 2026.",
+    "categories": ["cost", "mcp"],
+    "install": "uv tool install graphifyy && graphify install"
+  },
+  {
+    "slug": "claude-code-2-1-334",
+    "name": "Claude Code 2.1.334",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "December 1, 2026 release: VS Code gets a refreshed UI with Mermaid diagram rendering and a 'Review Session Changes' command; the web version adds one-time scheduled tasks and Git providers settings for organizations; the /model picker now has search when you have more than 25 models. 201 bug fixes.",
+    "categories": ["anthropic"]
+  },
+  {
+    "slug": "reticlehq-reticle",
+    "name": "Reticle",
+    "primary_url": "https://github.com/reticlehq/reticle",
+    "hook": "Proof layer for AI agents: drives your real app in the browser or on desktop via the OS accessibility tree and returns honest pass/fail/unknown verdicts with evidence. CI gate fails a build when a saved journey stops passing. Works with any MCP-capable agent including Claude Code. 1.3k GitHub stars.",
+    "categories": ["mcp"],
+    "install": "npx @reticlehq/server init"
+  },
+  {
+    "slug": "epicgames-unreal-engine-skills",
+    "name": "Unreal Engine Skills for Claude Code",
+    "primary_url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+    "hook": "Official Epic Games plugin that lets Claude control a live Unreal Editor through MCP, with 30+ toolsets covering actors, Blueprints, Niagara, Sequencer, UI, and automation testing. A SessionStart hook primes Claude with UE conventions automatically. 2.1k stars and 219 forks; available from the official claude-plugins-official marketplace.",
+    "categories": ["mcp"],
+    "install": "/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official"
+  },
+  {
+    "slug": "slackapi-slack-skills-plugin",
+    "name": "Slack Skills Plugin",
+    "primary_url": "https://github.com/slackapi/slack-skills-plugin",
+    "hook": "Official Slack API org plugin: nine skills covering messaging, search, Block Kit, app creation, and testing, plus five slash commands (/slack:summarize-channel, /slack:standup, etc.) and a hosted Slack MCP server. Updated November 27, 2026; 177 GitHub stars.",
+    "categories": ["mcp"],
+    "install": "/plugin marketplace add slackapi/slack-skills-plugin && /plugin install slack@slack"
+  },
+  {
+    "slug": "anthropic-claude-code-security-review",
+    "name": "Claude Code Security Review GitHub Action",
+    "primary_url": "https://github.com/anthropics/claude-code-security-review",
+    "hook": "Official Anthropic GitHub Action that automatically reviews every new pull request for security vulnerabilities and posts inline comments with concerns and fix recommendations. Covers SQL injection, XSS, auth flaws, insecure data handling, and dependency issues; patches are never applied automatically. Available to all Claude Code users.",
+    "categories": ["anthropic"],
+    "install": "See README"
+  },
+  {
+    "slug": "qingyuna-answer-me-with-html",
+    "name": "Answer Me With HTML",
+    "primary_url": "https://github.com/QingYunA/answer-me-with-html",
+    "hook": "Claude Code skill that rewrites dense AI answers as single-page visual HTML explainers — AlphaSignal clocked 87% faster comprehension. Gets cited in Chinese and English Claude skills roundups; ~4,490 GitHub stars, last updated October 2026.",
+    "categories": ["design"]
+  },
+  {
+    "slug": "rohitg00-awesome-claude-code-toolkit",
+    "name": "Awesome Claude Code Toolkit",
+    "primary_url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+    "hook": "One-stop curated toolkit: 135 agents, 35 skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, and 26 companion apps under a single Apache-2.0 repo. Also links to 400k+ skills via the SkillKit marketplace. 2.9k stars, 1.2k forks.",
+    "categories": ["mcp"],
+    "install": "See README"
+  },
+  {
+    "slug": "the911fund-skill-of-skills",
+    "name": "Skill of Skills",
+    "primary_url": "https://github.com/the911fund/skill-of-skills",
+    "hook": "Quality-ranked discovery engine for AI coding skills, plugins, and MCP servers across Claude Code, Codex, Cursor, Windsurf, and Cline — think of it as a curated registry that surfaces the best rather than the most. Live at skills.911fund.io. 91 GitHub stars with n8n workflow support built in.",
+    "categories": ["mcp"]
+  },
+  {
+    "slug": "daymade-claude-code-skills",
+    "name": "Daymade Claude Code Skills",
+    "primary_url": "https://github.com/daymade/claude-code-skills",
+    "hook": "Professional skills marketplace repo with a commit as recent as December 2, 2026, shipping production-ready skills that extend Claude Code's own workflows. Available as a custom marketplace; install it with a single claude plugin marketplace add command. ~1.1k GitHub stars.",
+    "categories": [],
+    "install": "claude plugin marketplace add https://github.com/daymade/claude-code-skills"
+  },
+  {
+    "slug": "michael-denyer-pstack-claude",
+    "name": "pstack-claude",
+    "primary_url": "https://github.com/michael-denyer/pstack-claude",
+    "hook": "Port of Poteto's pstack across five coding agents — Claude Code, Codex, GitHub Copilot, Gemini CLI, and others — giving each a consistent stack/context inspection command. Surfaced on the linny006 trending-claude-skills leaderboard at 3.7k GitHub stars.",
+    "categories": []
+  }
+]
