@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "claude-code-2-1-336",
+    "name": "Claude Code 2.1.336",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 3 release (missed in yesterday's digest): Enterprise admins can now push hooks and a status line from the Admin Console to every org seat. Remote Control lets you answer an in-process agent's permission prompt from your phone. `claude plugin validate` warns about `bin/` files that claude.ai refuses before you ship. New env vars `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS` and `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` for tuning unattended runs. Mods gain `$.process.open` and `view.isScrolledBack`. VS Code gets a Request control on MCP tool rows and Open in editor on image previews.",
+    "categories": ["anthropic"],
+    "install": "claude update"
+  },
+  {
+    "slug": "skills-over-mcp-beta",
+    "name": "Skills over MCP (Anthropic Public Beta)",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "secondary_urls": ["https://dataconomy.com/2026/11/26/anthropic-adds-skills-over-mcp-to-claude-and-claude-code/"],
+    "hook": "Anthropic's Nov 24 public beta (now rolling out to Pro/Max/Ultra) lets any MCP server ship bundled skills that appear directly in Claude Code's `/` menu as `server:skill`. Previously skills and MCP were separate ecosystems — now a single `claude mcp add` can deliver both capabilities at once. Requires CC 2.1.331+. Team plan admins enable it for their org. The companion `modelcontextprotocol/experimental-ext-skills` repo provides TypeScript types and JSON Schema for server authors.",
+    "categories": ["mcp", "anthropic"]
+  },
+  {
+    "slug": "juliusbrussee-caveman",
+    "name": "Caveman",
+    "primary_url": "https://github.com/JuliusBrussee/caveman",
+    "hook": "Claude Code skill that makes the agent write in terse caveman-style prose — strips filler, hedges, and verbose framing down to the core idea. Community benchmarks show ~65% fewer output tokens (22–87% range across 54 runs) with 18/18 correctness checks intact. The input overhead is ~1,160 tokens. At ~99k GitHub stars it is one of the fastest-growing cost skills in the ecosystem. The MindStudio JetBrains counter-test found +7.6% at low effort, so results depend on task type.",
+    "categories": ["cost", "skill"],
+    "install": "npx skills add juliusbrussee/caveman"
+  },
+  {
+    "slug": "stablyai-orca",
+    "name": "Orca",
+    "primary_url": "https://github.com/stablyai/orca",
+    "secondary_urls": ["https://orca.dev/"],
+    "hook": "Open-source (MIT) desktop app for running a fleet of coding-agent bots using your own subscriptions — Claude Code, Codex, Grok, and others — in parallel git worktrees with orchestration. Ships a companion mobile app (iOS/Android) for approving and monitoring runs remotely. Active daily shipping cadence, 156k stars and 10k forks. macOS, Windows, and Linux desktop packages; AUR and Homebrew casks.",
+    "categories": ["plugin"],
+    "install": "brew install --cask stablyai/orca/orca"
+  },
+  {
+    "slug": "pingdotgg-t3code",
+    "name": "T3 Code",
+    "primary_url": "https://github.com/pingdotgg/t3code",
+    "secondary_urls": ["https://t3.codes/"],
+    "hook": "Open-source control plane for coding agents (Claude Code, Codex, Cursor, OpenCode, any ACP-compatible agent): start a task at your desk and approve steps from your phone. Built-in git worktree management, diff view, commit, and PR creation. 89.3k stars, 15.4k forks. Desktop app (macOS/Windows/Linux), mobile apps (App Store/Play), CLI, and a Nix flake. First-class support for the ACP agent protocol.",
+    "categories": ["plugin"],
+    "install": "brew install --cask t3-code"
+  },
+  {
+    "slug": "yetone-magpie",
+    "name": "Magpie",
+    "primary_url": "https://github.com/yetone/magpie",
+    "secondary_urls": ["https://usemagpie.ai/"],
+    "hook": "Local gateway (port 3425) that pools every AI subscription and API key you already pay for — Claude, ChatGPT, GitHub Copilot, GLM Coding Plan, and more — routing any supported agent through whichever quota has headroom. When one plan runs out, the next takes over automatically. Also does privacy masking for secrets, usage tracking, routing groups, and plugin extensions. 45.7k stars, 4.2k forks. Go, Docker, and Nix installs.",
+    "categories": ["cost"],
+    "install": "go install github.com/yetone/magpie@latest"
+  },
+  {
+    "slug": "paperclipai-paperclip",
+    "name": "Paperclip",
+    "primary_url": "https://github.com/paperclipai/paperclip",
+    "hook": "Open-source app for managing AI agents at work — a team-oriented layer above Claude Code and similar tools for assigning, reviewing, and tracking what your agents are doing across projects and people. 119k GitHub stars. No install command listed in the README; check the releases page.",
+    "categories": ["plugin"],
+    "install": "See README"
+  },
+  {
+    "slug": "cathrynlavery-diagram-design",
+    "name": "diagram-design — Editorial Diagrams Without Figma",
+    "primary_url": "https://github.com/cathrynlavery/diagram-design",
+    "secondary_urls": ["https://blockchain.news/news/cathrynlavery-diagram-design-github-surge"],
+    "hook": "Still the fastest-rising design skill this week. cathrynlavery/diagram-design generates editorial-quality diagrams (52 types: flow charts, system maps, timelines, comparison tables, and more) as fully self-contained HTML/SVG, using typographic rules and brand colours from your project context. No Figma, no external renderer, no cloud. By BestSelf.co founder Cathryn Lavery. MIT-licensed.",
+    "categories": ["design", "skill"],
+    "install": "/plugin marketplace add cathrynlavery/diagram-design && /plugin install diagram-design@diagram-design",
+    "recurring_note": "↑ Day 7 — still accelerating from ~60k (Nov 28) to ~76k+ stars"
+  },
+  {
+    "slug": "mvanhorn-last30days",
+    "name": "last30days-skill",
+    "primary_url": "https://github.com/mvanhorn/last30days-skill",
+    "hook": "Research skill that queries 30+ sources in parallel (Reddit, HN, YouTube, Polymarket, GitHub, arXiv, Bluesky, DEV.to, Yahoo Finance, LinkedIn, and more) and ranks results by engagement — upvotes, views, prediction-market volume — not SEO. Zero-config for Reddit, HN, Polymarket, and GitHub. #1 claude-code trending repo by weekly star gain for 20 days running.",
+    "categories": ["skill"],
+    "install": "/plugin marketplace add mvanhorn/last30days-skill && /plugin install last30days",
+    "recurring_note": "↑ Day 20 — ~80k stars; sustained #1 weekly star-gain on the claude-code topic"
+  },
+  {
+    "slug": "eliorpom-cmd-antipode",
+    "name": "Antipode",
+    "primary_url": "https://github.com/eliorpom-cmd/antipode",
+    "hook": "Claude Code plugin that redistributes your unused weekly quota to public GitHub projects whose maintainers asked for help. You set a time budget; Antipode picks an issue, runs Claude Code, and opens a PR — the owner decides whether to merge. 43 stars. Requires GitHub CLI signed in and Python 3. Novel \"pay-it-forward\" concept born out of teams that consistently underspend their Max/Ultra allowance.",
+    "categories": ["plugin"],
+    "install": "claude plugin marketplace add eliorpom-cmd/antipode && claude plugin install antipode@antipode"
+  },
+  {
+    "slug": "LemurDaniel-claude-unwire",
+    "name": "claude-unwire",
+    "primary_url": "https://github.com/LemurDaniel/claude-unwire",
+    "hook": "Claude Code skill that reverse-engineers a web UI's undocumented HTTP API into a fully typed OpenAPI spec and a usable CLI — without touching the app's source code. The agent browses the UI with devtools open, intercepts traffic, infers schemas, and writes the spec. Useful for building integrations where no API documentation exists. PowerShell-based, Windows-focused.",
+    "categories": ["skill"],
+    "install": "See README"
+  },
+  {
+    "slug": "JlassiRafet-IGris",
+    "name": "IGris",
+    "primary_url": "https://github.com/JlassiRafet/IGris",
+    "hook": "Rust terminal orchestrator with a build-review-test pipeline baked in: one agent builds the code, a second agent reviews it, and your test suite casts the deciding vote. Zero shared state between agents — each works from the same git worktree snapshot. 6 stars, fresh Dec 2026 debut.",
+    "categories": ["plugin"],
+    "install": "See README"
+  },
+  {
+    "slug": "incident-io-skills",
+    "name": "incident.io Skills",
+    "primary_url": "https://github.com/incident-io/skills",
+    "hook": "Official incident.io plugin for Claude Code and Codex: bundled MCP server plus skills for responding to and investigating incidents, managing on-call schedules, working with escalation policies, and authoring the runbooks and Extensions that incident.io investigations draw on. Available directly from the official Anthropic plugin marketplace (`claude-plugins-official`).",
+    "categories": ["mcp"],
+    "install": "/plugin install incident-io@claude-plugins-official"
+  },
+  {
+    "slug": "myrialabs-clopen",
+    "name": "Clopen",
+    "primary_url": "https://github.com/myrialabs/clopen",
+    "hook": "All-in-one workspace layer for AI coding agents — surfaces project context, task tracking, and agent history into a single interface that works across Claude Code, Codex, and others. 66 stars, actively developed as of Dec 4, 2026.",
+    "categories": ["plugin"],
+    "install": "See README"
+  },
+  {
+    "slug": "alirezarezvani-claude-skills",
+    "name": "alirezarezvani/claude-skills",
+    "primary_url": "https://github.com/alirezarezvani/claude-skills",
+    "hook": "30.6k-star mega-collection of 434 Claude Code skills and plugins covering engineering, marketing, product, compliance, C-level advisory, research, and business ops. v2.3.0 (Dec 3, 2026) adds an llm-wiki plugin implementing Karpathy's LLM Wiki pattern — builds a Markdown knowledge vault inside Obsidian or the repo. Cross-compatible with Claude Code, Codex, Gemini CLI, Cursor, and 8+ other agents. Ships a built-in security auditor for vetting third-party skills.",
+    "categories": ["skill"],
+    "install": "/plugin marketplace add alirezarezvani/claude-skills && /plugin install engineering-skills@claude-code-skills",
+    "recurring_note": "↑ Day 13 — 30.6k stars; v2.3.0 adds Karpathy LLM Wiki pattern skill"
+  }
+]
