@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "cathrynlavery-diagram-design",
+    "name": "diagram-design — Editorial Diagrams Without Figma",
+    "primary_url": "https://github.com/cathrynlavery/diagram-design",
+    "hook": "Still the highest-velocity design skill this week. cathrynlavery/diagram-design generates editorial-quality diagrams (52 types: flow charts, system maps, timelines, comparison tables, and more) as fully self-contained HTML/SVG, using typographic rules and brand colours from your project context. No Figma, no external renderer, no cloud. By BestSelf.co founder Cathryn Lavery. MIT-licensed.",
+    "categories": ["design", "skill"],
+    "install": "/plugin marketplace add cathrynlavery/diagram-design && /plugin install diagram-design@diagram-design",
+    "recurring_note": "↑ Day 8 — ~80k stars and still accelerating"
+  },
+  {
+    "slug": "nextlevelbuilder-ui-ux-pro-max-skill",
+    "name": "UI UX Pro Max",
+    "primary_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "hook": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Ships 80 searchable UI styles, 194 industry-specific colour palettes, 74 font pairings, 25 chart types, 22 tech stacks (React, Vue, SwiftUI, Flutter, and more), 141 UX guidelines, and 194 reasoning rules for design system generation. Turns a prompt like \"Build a landing page for my beauty spa\" into a complete, tailored design system in one shot. 159.3k GitHub stars, 16.8k forks.",
+    "categories": ["design", "skill"],
+    "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill && /plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
+  },
+  {
+    "slug": "mksglu-context-mode",
+    "name": "Context Mode",
+    "primary_url": "https://github.com/mksglu/context-mode",
+    "hook": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandboxes code runs and shell commands, indexes output in a local SQLite FTS5 database, and returns only what a step prints — with a claimed 99.4% median reduction in output bytes for payloads above 10 KB (benchmark: 315 KB → 5.4 KB). Supports 11 coding agents. `ctx_resume` preserves session state across auto-compact. Zero telemetry; source-available (Elastic License 2.0). 34.9k stars, 2.4k forks; active as of Dec 5, 2026.",
+    "categories": ["cost", "mcp"],
+    "install": "claude plugin marketplace add mksglu/context-mode && claude plugin install context-mode@context-mode"
+  },
+  {
+    "slug": "garrytan-gstack",
+    "name": "gstack",
+    "primary_url": "https://github.com/garrytan/gstack",
+    "hook": "Ship agent-written code you can trust. gstack wraps Claude Code with a review panel, QA loop, and a destructive-command guard. Its own evals report /review catching 78.9% of planted bugs versus 42.2% for a plain single-model review, and the guard stopping 930 of 948 destructive commands in a replay suite. Dec 2, 2026 release v1.106.4.0 (Core-10 and lean-preamble default). Also ships /qa (tests in a real browser), /gstack-ship (PR with a check record), and /office-hours (design doc from a challenged idea). 142.6k stars, 21.2k forks. MIT.",
+    "categories": ["cost", "skill"],
+    "install": "claude plugin marketplace add garrytan/gstack"
+  },
+  {
+    "slug": "claude-code-2-1-337",
+    "name": "Claude Code 2.1.337",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 4 release. `/plugin install` now accepts a `git@`, `https://`, or `owner/repo` address directly — no marketplace registration step needed. Running skills can be sent to background in Desktop, cloud, and Remote Control sessions (opt-out per skill via `background: false` in frontmatter). Mods gain picture cards (`Button` can hold `Box` and `Image`) and `overflowY=\"scroll\"` for scrollable panes. Also new this week: 2.1.334 (Dec 1) dropped auto-compact to ~400K on 1M-context models and wired REVIEW.md into local `/code-review` runs.",
+    "categories": ["anthropic"],
+    "install": "claude update"
+  },
+  {
+    "slug": "mattpocock-skills",
+    "name": "Matt Pocock Skills",
+    "primary_url": "https://github.com/mattpocock/skills",
+    "hook": "\"Skills for Real Engineers. Straight from my .agents directory.\" Matt Pocock (Total TypeScript author) ships a production-tested skill set for professional engineering workflows. Highlights: `/grill-me` and `/grill-with-docs` interview you until a plan's design choices are resolved; `/tdd` runs red-green-refactor; `/diagnosing-bugs` does phased root-cause analysis; `/to-spec` → `/to-tickets` → `/implement` pipelines a conversation into shippable code. Available in the official Claude plugin marketplace. 340.2k stars, 28.8k forks.",
+    "categories": ["skill"],
+    "install": "claude plugin install mattpocock-skills@claude-plugins-official"
+  },
+  {
+    "slug": "juliusbrussee-caveman",
+    "name": "Caveman",
+    "primary_url": "https://github.com/JuliusBrussee/caveman",
+    "hook": "Claude Code skill that makes the agent write in terse caveman-style prose — strips filler, hedges, and verbose framing down to the core idea. Community benchmarks show ~65% fewer output tokens (22–87% range across 54 runs) with 18/18 correctness checks intact. The input overhead is ~1,160 tokens. At ~99k GitHub stars it is one of the fastest-growing cost skills in the ecosystem. The MindStudio JetBrains counter-test found +7.6% at low effort, so results depend on task type.",
+    "categories": ["cost", "skill"],
+    "install": "npx skills add juliusbrussee/caveman",
+    "recurring_note": "↑ Day 2 — ~99k stars; still top cost skill by weekly star-gain"
+  },
+  {
+    "slug": "mvanhorn-last30days",
+    "name": "last30days-skill",
+    "primary_url": "https://github.com/mvanhorn/last30days-skill",
+    "hook": "Research skill that queries 30+ sources in parallel (Reddit, HN, YouTube, Polymarket, GitHub, arXiv, Bluesky, DEV.to, Yahoo Finance, LinkedIn, and more) and ranks results by engagement — upvotes, views, prediction-market volume — not SEO. Zero-config for Reddit, HN, Polymarket, and GitHub. #1 claude-code trending repo by weekly star gain for 21 days running.",
+    "categories": ["skill"],
+    "install": "/plugin marketplace add mvanhorn/last30days-skill && /plugin install last30days",
+    "recurring_note": "↑ Day 21 — ~80k stars; sustained #1 weekly star-gain on the claude-code topic"
+  },
+  {
+    "slug": "alirezarezvani-claude-skills",
+    "name": "alirezarezvani/claude-skills",
+    "primary_url": "https://github.com/alirezarezvani/claude-skills",
+    "hook": "410+ Claude Code skills and plugins covering engineering, marketing, product, compliance, C-level advisory, research, and business ops. v2.14.20 (Dec 3, 2026) shipping fixes and new agent harness bundles. Cross-compatible with Claude Code, Codex, Gemini CLI, Cursor, and 8+ other agents. Ships a built-in security auditor for vetting third-party skills. 30.6k+ stars.",
+    "categories": ["skill"],
+    "install": "/plugin marketplace add alirezarezvani/claude-skills && /plugin install engineering-skills@claude-code-skills",
+    "recurring_note": "↑ Day 14 — v2.14.20 landed Dec 3; still top all-in-one skills collection by breadth"
+  },
+  {
+    "slug": "langfuse-claude-observability-plugin",
+    "name": "Langfuse Observability Plugin",
+    "primary_url": "https://github.com/langfuse/Claude-Observability-Plugin",
+    "secondary_urls": ["https://langfuse.com/integrations/developer-tools/claude-code"],
+    "hook": "Official Langfuse plugin that traces every Claude Code session through the Stop and SessionEnd hooks. Captures turns, model generations with token usage and cost, thinking blocks, tool calls, skill invocations, subagents, and pasted or returned images — and ships it all to your Langfuse project. Works in the CLI and Desktop Code mode (not Chat mode). Requires `uv` on the PATH. Single-step configuration via `/plugin configure langfuse-observability@langfuse-observability`.",
+    "categories": ["mcp"],
+    "install": "claude plugin marketplace add langfuse/Claude-Observability-Plugin && claude plugin install langfuse-observability@langfuse-observability"
+  }
+]
