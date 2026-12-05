@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Digest — December 5, 2026</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0b0d10; color: #e6e9ef; line-height: 1.5; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; }
+a { color: #7aa2f7; text-decoration: none; }
+a:hover { color: #a3bffa; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 22px; margin: 40px 0 12px; border-bottom: 1px solid #1e232b; padding-bottom: 8px; }
+h3 { margin: 0 0 6px; font-size: 17px; }
+h3 a { color: #e6e9ef; }
+h3 a:hover { color: #a3bffa; }
+p.sub { color: #9aa3b2; margin: 0 0 32px; }
+.crumb { color: #9aa3b2; font-size: 13px; margin-bottom: 16px; }
+.hero { display: grid; gap: 12px; margin: 0 0 40px; }
+.hero-card { position: relative; border: 1px solid #1e232b; border-radius: 12px; padding: 20px 24px; background: linear-gradient(180deg, #0f1217 0%, #0b0d10 100%); transition: border-color 0.15s; }
+.hero-card:hover { border-color: #3a4049; }
+.hero-card h2 { margin: 0 0 6px; font-size: 18px; color: #e6e9ef; border: none; padding: 0; }
+.hero-card p { margin: 0; color: #9aa3b2; font-size: 14px; }
+.hero-card .arrow { position: absolute; top: 20px; right: 24px; color: #6a7280; font-size: 20px; }
+.hero-card code { background: #1a1e25; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+.section-title { font-size: 13px; font-weight: 600; color: #9aa3b2; text-transform: uppercase; letter-spacing: 0.05em; margin: 32px 0 12px; }
+.monthly-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin-bottom: 32px; }
+.monthly-grid .mini { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; border: 1px solid #1e232b; border-radius: 8px; background: #0f1217; color: #e6e9ef; font-size: 14px; }
+.monthly-grid .mini:hover { border-color: #3a4049; }
+.monthly-grid .mini .count { color: #6a7280; font-size: 12px; }
+.daily-list { border: 1px solid #1e232b; border-radius: 12px; padding: 4px 0; background: #0f1217; }
+.daily-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; border-bottom: 1px solid #1e232b; gap: 16px; }
+.daily-item:last-child { border-bottom: none; }
+.daily-item .date { color: #e6e9ef; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.daily-item .teaser { color: #9aa3b2; font-size: 13px; flex: 1; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.empty { color: #6a7280; font-size: 13px; padding: 20px; text-align: center; font-style: italic; }
+.item { padding: 20px 0; border-top: 1px solid #1e232b; }
+.item:first-of-type { border-top: none; }
+.item .hook { color: #c2c8d4; font-size: 14px; margin: 6px 0 10px; }
+.item .secondary { font-size: 12px; color: #6a7280; margin-bottom: 8px; }
+.item .secondary a { color: #7aa2f7; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; align-items: center; }
+.badge { font-size: 11px; padding: 2px 10px; border-radius: 999px; font-weight: 500; letter-spacing: 0.02em; }
+.trend, .stars { font-size: 11px; color: #9aa3b2; }
+.recurring { margin-top: 6px; font-size: 12px; color: #fbbf24; }
+.tags { margin-top: 4px; font-size: 11px; color: #6a7280; line-height: 1.5; }
+pre { background: #1a1e25; border: 1px solid #2a3039; border-radius: 8px; padding: 10px 42px 10px 12px; overflow-x: auto; font-size: 13px; position: relative; margin: 8px 0 4px; }
+pre code { font-family: "SF Mono", Monaco, Menlo, Consolas, monospace; color: #e6e9ef; }
+.copy { position: absolute; top: 6px; right: 6px; background: #2a3039; border: none; color: #e6e9ef; padding: 3px 8px; border-radius: 4px; font-size: 11px; cursor: pointer; font-family: inherit; }
+.copy:hover { background: #3a4049; }
+details { margin-bottom: 16px; border: 1px solid #1e232b; border-radius: 12px; background: #0f1217; }
+summary { cursor: pointer; font-weight: 600; font-size: 16px; padding: 16px 20px; user-select: none; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "▸"; color: #6a7280; transition: transform 0.15s; font-size: 12px; }
+details[open] summary::after { transform: rotate(90deg); }
+summary .count { color: #6a7280; font-weight: 400; font-size: 13px; }
+.month-body { padding: 0 20px 12px; }
+.toc { position: sticky; top: 0; background: #0b0d10; border-bottom: 1px solid #1e232b; display: flex; flex-wrap: wrap; gap: 16px; padding: 12px 0; margin: 0 0 24px; z-index: 10; }
+.toc a { color: #e6e9ef; font-size: 13px; }
+.toc a .count { color: #6a7280; }
+.foot { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1e232b; color: #6a7280; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">← Back to hub</a></div>
+<h1>Daily Digest — December 5, 2026</h1><p class="sub">Top 10 hottest Claude Code ecosystem items from the past 72 hours.</p>
+<article class="item">
+  <h3><a href="https://github.com/cathrynlavery/diagram-design">diagram-design — Editorial Diagrams Without Figma</a></h3>
+  <p class="hook">Still the highest-velocity design skill this week. cathrynlavery/diagram-design generates editorial-quality diagrams (52 types: flow charts, system maps, timelines, comparison tables, and more) as fully self-contained HTML/SVG, using typographic rules and brand colours from your project context. No Figma, no external renderer, no cloud. By BestSelf.co founder Cathryn Lavery. MIT-licensed.</p>
+  
+  <div class="badges"><span class="badge" style="background:#3b2b5c;color:#c4b5fd">design</span> <span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">plugin · marketplace</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add cathrynlavery/diagram-design &amp;&amp; /plugin install diagram-design@diagram-design</code></pre>
+  <div class="recurring">↑ Day 8 — ~80k stars and still accelerating</div>
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">UI UX Pro Max</a></h3>
+  <p class="hook">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Ships 80 searchable UI styles, 194 industry-specific colour palettes, 74 font pairings, 25 chart types, 22 tech stacks (React, Vue, SwiftUI, Flutter, and more), 141 UX guidelines, and 194 reasoning rules for design system generation. Turns a prompt like &quot;Build a landing page for my beauty spa&quot; into a complete, tailored design system in one shot. 159.3k GitHub stars, 16.8k forks.</p>
+  
+  <div class="badges"><span class="badge" style="background:#3b2b5c;color:#c4b5fd">design</span> <span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">frontend · plugin · marketplace</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill &amp;&amp; /plugin install ui-ux-pro-max@ui-ux-pro-max-skill</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/mksglu/context-mode">Context Mode</a></h3>
+  <p class="hook">Free, local plugin that keeps tool output out of your coding agent&#39;s context window. Sandboxes code runs and shell commands, indexes output in a local SQLite FTS5 database, and returns only what a step prints — with a claimed 99.4% median reduction in output bytes for payloads above 10 KB (benchmark: 315 KB → 5.4 KB). Supports 11 coding agents. `ctx_resume` preserves session state across auto-compact. Zero telemetry; source-available (Elastic License 2.0). 34.9k stars, 2.4k forks; active as of Dec 5, 2026.</p>
+  
+  <div class="badges"><span class="badge" style="background:#1f4d3d;color:#6ee7b7">cost</span> <span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  <div class="tags">plugin · context · viral · marketplace</div>
+  <pre><button class="copy">copy</button><code>claude plugin marketplace add mksglu/context-mode &amp;&amp; claude plugin install context-mode@context-mode</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/garrytan/gstack">gstack</a></h3>
+  <p class="hook">Ship agent-written code you can trust. gstack wraps Claude Code with a review panel, QA loop, and a destructive-command guard. Its own evals report /review catching 78.9% of planted bugs versus 42.2% for a plain single-model review, and the guard stopping 930 of 948 destructive commands in a replay suite. Dec 2, 2026 release v1.106.4.0 (Core-10 and lean-preamble default). Also ships /qa (tests in a real browser), /gstack-ship (PR with a check record), and /office-hours (design doc from a challenged idea). 142.6k stars, 21.2k forks. MIT.</p>
+  
+  <div class="badges"><span class="badge" style="background:#1f4d3d;color:#6ee7b7">cost</span> <span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">design · plugin · viral · marketplace · browser</div>
+  <pre><button class="copy">copy</button><code>claude plugin marketplace add garrytan/gstack</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://code.claude.com/docs/en/changelog">Claude Code 2.1.337</a></h3>
+  <p class="hook">Dec 4 release. `/plugin install` now accepts a `git@`, `https://`, or `owner/repo` address directly — no marketplace registration step needed. Running skills can be sent to background in Desktop, cloud, and Remote Control sessions (opt-out per skill via `background: false` in frontmatter). Mods gain picture cards (`Button` can hold `Box` and `Image`) and `overflowY=&quot;scroll&quot;` for scrollable panes. Also new this week: 2.1.334 (Dec 1) dropped auto-compact to ~400K on 1M-context models and wired REVIEW.md into local `/code-review` runs.</p>
+  
+  <div class="badges"><span class="badge" style="background:#5c3a1f;color:#fdba74">anthropic</span>  </div>
+  <div class="tags">skill · plugin · marketplace</div>
+  <pre><button class="copy">copy</button><code>claude update</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/mattpocock/skills">Matt Pocock Skills</a></h3>
+  <p class="hook">&quot;Skills for Real Engineers. Straight from my .agents directory.&quot; Matt Pocock (Total TypeScript author) ships a production-tested skill set for professional engineering workflows. Highlights: `/grill-me` and `/grill-with-docs` interview you until a plan&#39;s design choices are resolved; `/tdd` runs red-green-refactor; `/diagnosing-bugs` does phased root-cause analysis; `/to-spec` → `/to-tickets` → `/implement` pipelines a conversation into shippable code. Available in the official Claude plugin marketplace. 340.2k stars, 28.8k forks.</p>
+  
+  <div class="badges"><span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">design · plugin · viral · marketplace</div>
+  <pre><button class="copy">copy</button><code>claude plugin install mattpocock-skills@claude-plugins-official</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/JuliusBrussee/caveman">Caveman</a></h3>
+  <p class="hook">Claude Code skill that makes the agent write in terse caveman-style prose — strips filler, hedges, and verbose framing down to the core idea. Community benchmarks show ~65% fewer output tokens (22–87% range across 54 runs) with 18/18 correctness checks intact. The input overhead is ~1,160 tokens. At ~99k GitHub stars it is one of the fastest-growing cost skills in the ecosystem. The MindStudio JetBrains counter-test found +7.6% at low effort, so results depend on task type.</p>
+  
+  <div class="badges"><span class="badge" style="background:#1f4d3d;color:#6ee7b7">cost</span> <span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">token</div>
+  <pre><button class="copy">copy</button><code>npx skills add juliusbrussee/caveman</code></pre>
+  <div class="recurring">↑ Day 2 — ~99k stars; still top cost skill by weekly star-gain</div>
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a></h3>
+  <p class="hook">Research skill that queries 30+ sources in parallel (Reddit, HN, YouTube, Polymarket, GitHub, arXiv, Bluesky, DEV.to, Yahoo Finance, LinkedIn, and more) and ranks results by engagement — upvotes, views, prediction-market volume — not SEO. Zero-config for Reddit, HN, Polymarket, and GitHub. #1 claude-code trending repo by weekly star gain for 21 days running.</p>
+  
+  <div class="badges"><span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">plugin · viral · marketplace</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add mvanhorn/last30days-skill &amp;&amp; /plugin install last30days</code></pre>
+  <div class="recurring">↑ Day 21 — ~80k stars; sustained #1 weekly star-gain on the claude-code topic</div>
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/alirezarezvani/claude-skills">alirezarezvani/claude-skills</a></h3>
+  <p class="hook">410+ Claude Code skills and plugins covering engineering, marketing, product, compliance, C-level advisory, research, and business ops. v2.14.20 (Dec 3, 2026) shipping fixes and new agent harness bundles. Cross-compatible with Claude Code, Codex, Gemini CLI, Cursor, and 8+ other agents. Ships a built-in security auditor for vetting third-party skills. 30.6k+ stars.</p>
+  
+  <div class="badges"><span class="badge" style="background:#5c2343;color:#f9a8d4">skill</span>  </div>
+  <div class="tags">plugin · harness · marketplace · terminal · security</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add alirezarezvani/claude-skills &amp;&amp; /plugin install engineering-skills@claude-code-skills</code></pre>
+  <div class="recurring">↑ Day 14 — v2.14.20 landed Dec 3; still top all-in-one skills collection by breadth</div>
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/langfuse/Claude-Observability-Plugin">Langfuse Observability Plugin</a></h3>
+  <p class="hook">Official Langfuse plugin that traces every Claude Code session through the Stop and SessionEnd hooks. Captures turns, model generations with token usage and cost, thinking blocks, tool calls, skill invocations, subagents, and pasted or returned images — and ships it all to your Langfuse project. Works in the CLI and Desktop Code mode (not Chat mode). Requires `uv` on the PATH. Single-step configuration via `/plugin configure langfuse-observability@langfuse-observability`.</p>
+  <div class="secondary">Also: <a href="https://langfuse.com/integrations/developer-tools/claude-code">langfuse.com/integrations/developer-tools/claude-code</a></div>
+  <div class="badges"><span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  <div class="tags">skill · plugin · cost · token · marketplace · terminal</div>
+  <pre><button class="copy">copy</button><code>claude plugin marketplace add langfuse/Claude-Observability-Plugin &amp;&amp; claude plugin install langfuse-observability@langfuse-observability</code></pre>
+  
+</article>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', (e) => {
+  e.preventDefault();
+  navigator.clipboard.writeText(b.parentElement.querySelector('code').innerText);
+  const t = b.innerText; b.innerText = 'copied'; setTimeout(() => b.innerText = t, 1200);
+}));
+</script>
+</body>
+</html>
