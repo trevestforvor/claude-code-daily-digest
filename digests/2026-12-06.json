@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "nutlope-hallmark",
+    "name": "Hallmark",
+    "primary_url": "https://github.com/Nutlope/hallmark",
+    "hook": "Anti-AI-slop design skill for Claude Code, Codex and Cursor with 67.7k stars and +535 24h gains. v2 ships 50 visual themes, screenshot capture from URL or dev server, and new `redesign` / `audit` commands that run a 65-gate slop check on existing code.",
+    "categories": ["design"],
+    "install": "npx skills add nutlope/hallmark -g"
+  },
+  {
+    "slug": "tt-a1i-archify",
+    "name": "Archify",
+    "primary_url": "https://github.com/tt-a1i/archify",
+    "hook": "Architecture diagram skill at 104.3k stars, gaining +790 stars in the past 24 hours with a December 6 changelog entry for v3.3.5. Turns any idea, codebase, or PR into an interactive HTML diagram across 10 diagram types, with Architecture Diagnosis mode and story-video walkthroughs.",
+    "categories": ["design"],
+    "install": "npx -y skills@latest add https://archify.si --skill archify --agent claude-code --global --copy --yes"
+  },
+  {
+    "slug": "guluguludog0-officepals",
+    "name": "OfficePals",
+    "primary_url": "https://github.com/guluguludog0-commits/officepals",
+    "hook": "Desktop app that renders your Claude Code and Codex sessions as coworkers in a cozy 3D office — each agent appears as a character whose location and actions mirror its live state (reading files, running tests, waiting for approval). Uses hooks to relay events to a local server on 127.0.0.1; no cloud dependency.",
+    "categories": ["design", "dev-workflow"],
+    "install": "See README (download .dmg for Mac Apple Silicon or .exe for Windows x64 from Releases)"
+  },
+  {
+    "slug": "0xtaoz-brain-recall",
+    "name": "brain-recall",
+    "primary_url": "https://github.com/0xTaoZ/brain-recall",
+    "hook": "Local memory MCP that indexes the session logs and memory files Claude Code already writes — zero LLM calls, zero extra spend. Stores its index in a SQLite file and exposes a read-only MCP server so agents can search past work; `brain-recall init` appends a one-liner to CLAUDE.md to trigger lookups automatically.",
+    "categories": ["cost", "memory", "mcp"],
+    "install": "pip install brain-recall && brain-recall init && claude mcp add --scope user brain-recall -- uvx brain-recall mcp"
+  },
+  {
+    "slug": "affaan-m-ecc",
+    "name": "ECC — Everything Claude Code",
+    "primary_url": "https://github.com/affaan-m/ECC",
+    "hook": "Agent harness performance system at 317.5k stars and +649 star gains in the past 24 hours. v2.2.3 adds a guided manifest-driven setup for Claude Code, Codex and Kimi Code, plus doctor / repair / uninstall commands and a Plan Canvas browser review. Ships 72 agents, 328 skills, 99 command shims, hooks, rules and AgentShield security scanning.",
+    "categories": ["skill", "dev-workflow"],
+    "install": "npx ecc-universal@2.2.3 setup"
+  },
+  {
+    "slug": "lemomo-ai-lemo-opuscar",
+    "name": "Lemo-Opuscar",
+    "primary_url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "hook": "Claude Code skill that directs, scores and renders short films entirely in code across 59 distinct film styles — no video model required. Added to the marketplace November 17, 2026 and now at ~26k stars with +475 gains in the past 24 hours, surfacing as one of today's fastest-rising creative skills.",
+    "categories": ["design", "skill"],
+    "install": "See README"
+  },
+  {
+    "slug": "jwuthri-cloud-quireai",
+    "name": "QuireAi",
+    "primary_url": "https://github.com/jwuthri-cloud/QuireAi",
+    "hook": "AI-native IDE for Jupyter notebooks that delegates to Claude via your existing Claude Code login — no API key needed. Agents read cells, live variables and kernel outputs, then edit and run cells in Read / Ask / Auto permission modes; an \"Arms\" feature lets Claude explore several approaches side-by-side in parallel kernel copies.",
+    "categories": ["dev-workflow", "mcp"],
+    "install": "uvx --from quireai quire my-notebook.ipynb"
+  },
+  {
+    "slug": "jasoncolapietro-suede-creator-skills",
+    "name": "Suede Creator Skills",
+    "primary_url": "https://github.com/JasonColapietro/suede-creator-skills",
+    "hook": "80-skill pack for Claude Code and Codex spanning shipping, SEO / AEO, demand-gen, revenue, and creator rights. Includes a dependency-free MCP server (`suede-skills-mcp`) exposing 12 tools, an npm package, and a PyPI package — installable from the Claude Code marketplace or as an MCP server for other agents.",
+    "categories": ["skill"],
+    "install": "/plugin marketplace add JasonColapietro/suede-creator-skills"
+  },
+  {
+    "slug": "orrrge-cos-topconf-skill",
+    "name": "cos-topconf-skill",
+    "primary_url": "https://github.com/OrrrGE/cos-topconf-skill",
+    "hook": "Meta-skill that ingests papers from a Zotero library, BibTeX list or local PDFs and generates a fully installable domain-specific research skill covering literature review, experiment design, paper drafting and simulated peer review. Works with Antigravity, Claude Code, Codex and opencode; 100 stars at discovery.",
+    "categories": ["skill"],
+    "install": "See README (git clone + python install.py all)"
+  },
+  {
+    "slug": "getaero-gtm-eng-skills",
+    "name": "GTM Engineering Skills",
+    "primary_url": "https://github.com/getaero-io/gtm-eng-skills",
+    "hook": "10 skills that turn Claude Code into a GTM engineering workstation backed by the Deepline CLI and 28+ data providers. Skills cover TAM building, investor-portfolio prospecting, LinkedIn URL resolution, niche-signal discovery and Clay-to-Deepline workflow conversion; all callable with the `npx skills add` one-liner.",
+    "categories": ["skill"],
+    "install": "npx skills add getaero-io/gtm-eng-skills --all"
+  },
+  {
+    "slug": "poliucode-antigravity-codex-mcp",
+    "name": "Antigravity–Codex MCP",
+    "primary_url": "https://github.com/poliucode/antigravity-codex-mcp",
+    "hook": "Zero-dependency local MCP server that lets Google Antigravity's Orchestrator mode delegate coding and review tasks to the OpenAI Codex CLI already on your machine. Bundles a live monitoring dashboard tracking task progress, Codex 5-hour and weekly quota, usage history, and supports routing to OpenAI-compatible providers like DeepSeek.",
+    "categories": ["mcp"],
+    "install": "See README (git clone + configure ~/.gemini/config/mcp_config.json)"
+  },
+  {
+    "slug": "yoanbernabeu-producthunt-skills",
+    "name": "Product Hunt Launch Skills",
+    "primary_url": "https://github.com/yoanbernabeu/producthunt-skills",
+    "hook": "31 MIT-licensed skills for running a Product Hunt launch campaign from strategy through compliance, covering hunter outreach, gallery images, promo emails, comment playbooks and post-launch analytics. Compatible with Claude Code, Cursor, Codex and 20+ other agents.",
+    "categories": ["skill"],
+    "install": "See README"
+  },
+  {
+    "slug": "dunhkpcc-claude-guardian",
+    "name": "Claude-Guardian",
+    "primary_url": "https://github.com/DUNHKpcc/Claude-Guardian",
+    "hook": "All-in-one skill (primarily for Codex) for Claude account setup and risk prevention at ~2.5k stars. Checks device, account history, network environment and payment options, then recommends local vs VPS vs VM setups, covers subscription prep, stable exit IPs, and troubleshooting for 403 / 429 / 529 errors.",
+    "categories": ["skill"],
+    "install": "See README (git clone + copy skills/claude-guardian to ~/.codex/skills/)"
+  }
+]
