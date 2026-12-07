@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "voltagent-awesome-design-md",
+    "name": "awesome-design-md",
+    "primary_url": "https://github.com/VoltAgent/awesome-design-md",
+    "hook": "136.6K-star collection of DESIGN.md files extracted from real brand design systems — Tesla, Vercel, Linear, Apple, and 90+ others. Gained +5,939 stars this week, the highest single-week gain for any design tool in the ecosystem. Drop a site's DESIGN.md into your project root and any coding agent reads it to generate matching UI without further prompting.",
+    "categories": ["design"],
+    "install": "Copy the target site's DESIGN.md to your project root (see README)"
+  },
+  {
+    "slug": "stablyai-orca",
+    "name": "Orca",
+    "primary_url": "https://github.com/stablyai/orca",
+    "secondary_urls": [],
+    "hook": "Orca is on its fourth consecutive day on GitHub weekly trending — +15,240 stars this week at 162.8K total, the highest weekly gain anywhere in the Claude ecosystem right now. The MIT-licensed desktop/mobile app runs Claude Code (and any other CLI agent) in isolated git worktrees side-by-side, with phone push notifications, inline diff review with line annotations, and a fleet-coordinator mode that splits large jobs across parallel worker agents.",
+    "categories": ["workflow", "agent"],
+    "install": "brew install --cask stablyai/orca/orca",
+    "recurring_note": "↑ Day 4 — 162.8K stars, +15,240 this week; highest weekly gain in the ecosystem"
+  },
+  {
+    "slug": "elementalsouls-claude-bughunter",
+    "name": "Claude-BugHunter",
+    "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "hook": "Back on GitHub weekly trending after a brief gap — 36.2K stars, +7,983 this week. The 85-skill, 16-slash-command bundle for authorized bug bounty and external red-team work is the fastest-growing security plugin in the Claude Code ecosystem. Skills cover recon, web app testing, API fuzzing, XSS/SQLi chains, and report generation; explicitly excludes post-exploitation, C2, and internal AD attacks.",
+    "categories": ["security", "skills"],
+    "install": "/plugin marketplace add elementalsouls/Claude-BugHunter && /plugin install claude-bughunter@elementalsouls",
+    "recurring_note": "↑ Re-entry — 36.2K stars, +7,983 this week"
+  },
+  {
+    "slug": "cathrynlavery-diagram-design",
+    "name": "diagram-design",
+    "primary_url": "https://github.com/cathrynlavery/diagram-design",
+    "hook": "Day 9 of continuous trending at 80.2K stars and +4,658 this week. Outputs self-contained HTML+SVG diagrams that render in every agent harness — Claude Code, Codex, Copilot, Cursor, and others — with no external dependencies. Still the top multi-harness diagram skill by weekly star velocity.",
+    "categories": ["design", "skills"],
+    "install": "See README",
+    "recurring_note": "↑ Day 9 — 80.2K stars, +4,658 this week"
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers",
+    "primary_url": "https://github.com/obra/superpowers",
+    "hook": "Back on GitHub weekly trending at 334.3K stars with +5,642 gains this week. The TDD-driven methodology framework guides agents through brainstorming, planning, test-driven implementation, and retrospectives. Now supports 10+ harnesses including Claude Code, Codex, Muse, Hermes, Devin, Kimi, and Pi; available from the official plugin marketplace in one command.",
+    "categories": ["workflow", "skills"],
+    "install": "/plugin install superpowers@claude-plugins-official",
+    "recurring_note": "↑ Re-entry — 334.3K stars, +5,642 this week"
+  },
+  {
+    "slug": "juliusbrussee-caveman",
+    "name": "caveman",
+    "primary_url": "https://github.com/JuliusBrussee/caveman",
+    "hook": "Day 3 of this run at ~47K stars. The caveman skill cuts output tokens by ~65% on average (benchmark across 10 prompts, range 22–87%) by instructing the agent to drop filler and reply in terse fragments. Best for cost-sensitive bulk workflows; adds ~1–1.5K input tokens per turn but saves substantially more on output at Claude's pricing.",
+    "categories": ["cost", "skills"],
+    "install": "claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
+    "recurring_note": "↑ Day 3 — ~47K stars, top cost skill this week"
+  },
+  {
+    "slug": "mvanhorn-last30days",
+    "name": "last30days-skill",
+    "primary_url": "https://github.com/mvanhorn/last30days-skill",
+    "hook": "Entering Day 22 of continuous trending with 81.8K stars and +4,233 this week. The research skill queries 15+ sources in parallel — Reddit, HN, YouTube, Polymarket, GitHub, patents, jobs pages — returning AI-scored summaries ranked by real-money odds and engagement. v4 added patent 'Secret Signals' for unannounced company activity and Yahoo Finance tracking.",
+    "categories": ["research", "skills"],
+    "install": "/plugin marketplace add mvanhorn/last30days-skill && /plugin install last30days",
+    "recurring_note": "↑ Day 22 — 81.8K stars, +4,233 this week"
+  },
+  {
+    "slug": "zhouxiaoka-autoclip",
+    "name": "AutoClip",
+    "primary_url": "https://github.com/zhouxiaoka/autoclip",
+    "hook": "Local-first open-source AI video clipping tool at 22.9K stars, +4,162 this week. AutoClip cuts podcasts and streams into short vertical clips for TikTok/Reels/Shorts — and ships a built-in MCP server so Claude Code agents can clip, caption, and export programmatically. Runs fully offline with Ollama or LM Studio; cloud speech recognition is opt-in.",
+    "categories": ["mcp", "video"],
+    "install": "claude mcp add autoclip -- uvx autoclip-mcp"
+  },
+  {
+    "slug": "google-labs-stitch-skills",
+    "name": "stitch-skills",
+    "primary_url": "https://github.com/google-labs-code/stitch-skills",
+    "hook": "Google Labs' official agent-skills library for the Stitch MCP server, still gaining at 17.1K stars and +2,853 this week. Compatible with Claude Code, Cursor, and Gemini CLI so a team can share one skill set across agents without maintaining per-tool copies. Installs through the standard plugin marketplace.",
+    "categories": ["mcp", "skills"],
+    "install": "See README",
+    "recurring_note": "↑ Day 10 — 17.1K stars, +2,853 this week"
+  },
+  {
+    "slug": "yusufkaraaslan-skill-seekers",
+    "name": "skill-seekers-plugin",
+    "primary_url": "https://github.com/yusufkaraaslan/skill-seekers-plugin",
+    "hook": "New Claude Code plugin exposing 35 MCP tools that ingest 17 source types — GitHub repos, PDFs, Confluence, Notion, Slack, Discord, YouTube, Jupyter notebooks — and package them as vector-ready skills or RAG knowledge. The /create-skill and /sync-config commands run locally with an optional remote server; install via pip then the plugin marketplace.",
+    "categories": ["mcp", "skills"],
+    "install": "pip install skill-seekers[mcp] && /plugin marketplace add yusufkaraaslan/skill-seekers-plugin && /plugin install skill-seekers"
+  }
+]
