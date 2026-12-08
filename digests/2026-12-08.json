@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "cathrynlavery-diagram-design",
+    "name": "diagram-design",
+    "primary_url": "https://github.com/cathrynlavery/diagram-design",
+    "hook": "Day 10 of continuous trending at 80.7K stars. Generates 52 diagram types — flow charts, system maps, timelines, comparison tables, and more — as fully self-contained HTML/SVG with no external renderer or cloud calls. Renders across Claude Code, Codex, Cursor, Copilot, and 10+ other harnesses. The longest consecutive trending streak for a pure design skill in the ecosystem this year.",
+    "categories": ["design", "skills"],
+    "install": "/plugin marketplace add cathrynlavery/diagram-design && /plugin install diagram-design@diagram-design",
+    "recurring_note": "↑ Day 10 — 80.7K stars, still trending"
+  },
+  {
+    "slug": "iart-ai-motion-design-skills",
+    "name": "motion-design-skills",
+    "primary_url": "https://github.com/iart-ai/motion-design-skills",
+    "hook": "Nine motion design skills packaged for Claude Code, Cursor, Codex, and 40+ other agents — covers animation timing and easing, color theory, shot composition, art direction, After Effects workflows, beat-sync editing, programmatic video with Remotion, logo animation, and motion backgrounds. MIT-licensed. 312 stars, standard one-command install.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add iart-ai/motion-design-skills"
+  },
+  {
+    "slug": "deenukhan-animation-styles",
+    "name": "animation-styles",
+    "primary_url": "https://github.com/deenukhan/animation-styles",
+    "hook": "Claude Code skill with 39 fully hand-coded animation styles — whiteboard, ukiyo-e, pixel art, and 36 more — each drawn entirely in SVG and canvas via Remotion with zero image or video AI. Tell it your story and it outputs a 4:5 MP4 silent animation in the style you choose. 366 stars, MIT.",
+    "categories": ["design", "skills"],
+    "install": "git clone --depth 1 https://github.com/deenukhan/animation-styles.git ~/.claude/skills/animation-styles && cd ~/.claude/skills/animation-styles && npm install"
+  },
+  {
+    "slug": "iart-ai-explainer-video-skills",
+    "name": "explainer-video-skills",
+    "primary_url": "https://github.com/iart-ai/explainer-video-skills",
+    "hook": "Six skills that produce narrated explainer videos from pure code — 30–90s narrated shorts, 15–30s repo launch videos with on-screen facts traced to source files, Wrapped-style recaps from a data table, animated step-by-step diagrams, hand-drawn VideoScribe-style whiteboard animations, and isometric 2.5D scenes. 217 stars, MIT.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add iart-ai/explainer-video-skills"
+  },
+  {
+    "slug": "voltagent-awesome-design-md",
+    "name": "awesome-design-md",
+    "primary_url": "https://github.com/VoltAgent/awesome-design-md",
+    "hook": "137.4K stars, Day 2. Added Retro Web DESIGN.md files this week — Dell (1996) and Nintendo.com (2001) join the Tesla, Vercel, Linear, and Apple collection. 134 DESIGN.md files total. Drop a site's file into your project root and any coding agent reads it to generate matching UI without further prompting.",
+    "categories": ["design"],
+    "install": "Copy the target site's DESIGN.md to your project root (see README)",
+    "recurring_note": "↑ Day 2 — 137.4K stars, Retro Web series added this week"
+  },
+  {
+    "slug": "realiti4-claude-swap",
+    "name": "claude-swap",
+    "primary_url": "https://github.com/realiti4/claude-swap",
+    "hook": "Python CLI for running multiple Claude Code accounts and auto-rotating between them as usage limits approach — switches at 90% by default, shows live 5h and 7-day usage for all accounts in a terminal dashboard, and runs accounts in parallel across terminal sessions. 5.2K stars, MIT. Teams running multiple Pro/Max subscriptions get uninterrupted coverage without manual log-out/log-in cycles.",
+    "categories": ["cost"],
+    "install": "uv tool install claude-swap"
+  },
+  {
+    "slug": "juliusbrussee-caveman",
+    "name": "caveman",
+    "primary_url": "https://github.com/JuliusBrussee/caveman",
+    "hook": "Day 4 at 125.6K stars. The terse-output cost skill added Caveman Code (free web edition) and new Auto + Blocks features this week. Community benchmarks show ~65% output-token reduction (22–87% range, 54 runs) with correctness intact; input overhead is ~1.1K tokens per turn. At Claude's current pricing the savings substantially outpace the overhead for most tasks.",
+    "categories": ["cost", "skills"],
+    "install": "npx skills add juliusbrussee/caveman",
+    "recurring_note": "↑ Day 4 — 125.6K stars; Caveman Code web edition launched this week"
+  },
+  {
+    "slug": "claude-code-2-1-339",
+    "name": "Claude Code 2.1.339",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "December 7 release. Haiku 5.5 is now live on Bedrock, Vertex, and Foundry via /model. Remote Control joins Code Mode along with /background (run skills in the background from Desktop, cloud, and Remote Control sessions) and /fork. VS Code installs now default to the redesigned panel look. Remote Control asks in the terminal before enabling.",
+    "categories": ["anthropic"],
+    "install": "claude update"
+  },
+  {
+    "slug": "stablyai-orca",
+    "name": "Orca",
+    "primary_url": "https://github.com/stablyai/orca",
+    "hook": "Day 5 at 166K stars, up 3.2K in the past 24 hours. MIT-licensed desktop and mobile app that runs Claude Code (and any other CLI agent) in isolated git worktrees side-by-side, with phone push notifications, inline diff review with line annotations, and a fleet-coordinator mode that splits large jobs across parallel worker agents.",
+    "categories": ["workflow", "agent"],
+    "install": "brew install --cask stablyai/orca/orca",
+    "recurring_note": "↑ Day 5 — 166K stars, +3.2K in 24h"
+  },
+  {
+    "slug": "mvanhorn-last30days",
+    "name": "last30days-skill",
+    "primary_url": "https://github.com/mvanhorn/last30days-skill",
+    "hook": "Day 23 of continuous trending at 82.3K stars. Research skill queries 30+ sources in parallel — Reddit, HN, YouTube, Polymarket, GitHub, arXiv, Bluesky, DEV.to, Yahoo Finance, LinkedIn, and more — returning AI-scored summaries ranked by real-money odds and engagement rather than SEO. The longest consecutive trending streak in the claude-code ecosystem this calendar year.",
+    "categories": ["research", "skills"],
+    "install": "/plugin marketplace add mvanhorn/last30days-skill && /plugin install last30days",
+    "recurring_note": "↑ Day 23 — 82.3K stars; longest streak in the ecosystem this year"
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers",
+    "primary_url": "https://github.com/obra/superpowers",
+    "hook": "Day 3 at 334.9K stars. The TDD-driven methodology framework (brainstorm → plan → test-driven implement → retrospective) now supports 10+ harnesses: Claude Code, Codex, Muse, Hermes, Devin, Kimi, Pi, Grok Build CLI, and more. Available from the official plugin marketplace in one command.",
+    "categories": ["workflow", "skills"],
+    "install": "/plugin install superpowers@claude-plugins-official",
+    "recurring_note": "↑ Day 3 — 334.9K stars, 10+ harness integrations"
+  },
+  {
+    "slug": "google-labs-stitch-skills",
+    "name": "stitch-skills",
+    "primary_url": "https://github.com/google-labs-code/stitch-skills",
+    "hook": "Day 11 at 17.4K stars. Google Labs' official agent-skills library for the Stitch MCP server stays cross-compatible with Claude Code, Cursor, and Gemini CLI — one shared skill set works across agents without maintaining per-tool copies. Installs through the standard plugin marketplace.",
+    "categories": ["mcp", "skills"],
+    "install": "See README",
+    "recurring_note": "↑ Day 11 — 17.4K stars"
+  },
+  {
+    "slug": "agentsecops-secopsgentkit",
+    "name": "SecOpsAgentKit",
+    "primary_url": "https://github.com/AgentSecOps/SecOpsAgentKit",
+    "hook": "241-star security operations toolkit for AI coding agents — 26 skills spanning SAST/DAST scanning, container and dependency audits, infrastructure-as-code checks, secret detection, threat modeling, policy-as-code enforcement, incident response, and offensive security testing. Installs from the plugin marketplace. MIT.",
+    "categories": ["security", "skills"],
+    "install": "/plugin marketplace add https://github.com/AgentSecOps/SecOpsAgentKit.git"
+  },
+  {
+    "slug": "piebald-ai-claude-code-system-prompts",
+    "name": "claude-code-system-prompts",
+    "primary_url": "https://github.com/Piebald-AI/claude-code-system-prompts",
+    "hook": "13.3K-star reference repo that tracks every part of Claude Code's system prompt — built-in tool descriptions, Plan/Explore/Task subagent prompts, and utility prompts — updated for each Claude Code version (738 commits). Essential reading for anyone building compatible tooling or trying to understand why Claude Code makes the decisions it does.",
+    "categories": ["research"],
+    "install": "See README"
+  },
+  {
+    "slug": "eliorpom-antipode",
+    "name": "Antipode",
+    "primary_url": "https://github.com/eliorpom-cmd/antipode",
+    "hook": "Plugin that puts unused Claude Code weekly quota to work on public GitHub projects — the agent picks an open issue, works on it, and submits a PR the owner can accept or reject. 43 stars, MIT, 315 commits. Requires gh CLI and Python 3. A novel approach to community contribution: your idle tokens become open-source pull requests.",
+    "categories": ["workflow"],
+    "install": "claude plugin marketplace add eliorpom-cmd/antipode && claude plugin install antipode@antipode"
+  }
+]
