@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "artemnovitckii-claude-animation-skills",
+    "name": "Claude Animation Skills",
+    "primary_url": "https://github.com/artemnovitckii/claude-animation-skills",
+    "hook": "11 single-command skills that render complete social-media reels from a plain text prompt—3D cartoon explainer, Kurzgesagt-style space, Minecraft voxel, Dan Koe black-and-white line art, animated city-map route—all locally, no AI video API needed. 2.4k stars with 364 forks; latest commit Dec 6.",
+    "categories": ["design"],
+    "install": "See README"
+  },
+  {
+    "slug": "fahniazz-claude-shorts-skills",
+    "name": "Claude Shorts Skills",
+    "primary_url": "https://github.com/fahniazz/claude-shorts-skills",
+    "hook": "Turn Claude Code into a Minecraft and 3D animation studio: 4 skills handle 55-second cartoon Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts, and 2:15 story videos—rendered locally with no AI video API. 642 stars; latest commit Dec 8.",
+    "categories": ["design"],
+    "install": "git clone https://github.com/fahniazz/claude-shorts-skills && mkdir -p ~/.claude/skills && cp -r claude-shorts-skills/skills/* ~/.claude/skills/"
+  },
+  {
+    "slug": "claude-code-2-1-341",
+    "name": "Claude Code v2.1.341",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 9 release: subagents now auto-resume after a cloud-session restart (no lost context), and a `customHeadersHelper` setting adds short-lived auth tokens to gateway requests. Breaking change: sandboxed commands can no longer read saved SSH and cloud logins by default—review `sandbox.credentials` before updating. 56 bug fixes, 10 improvements.",
+    "categories": ["official"],
+    "install": "claude update"
+  },
+  {
+    "slug": "claude-code-2-1-340",
+    "name": "Claude Code v2.1.340",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 8 release gives enterprise admins `lockedEffortLevel` to enforce a standard effort tier fleet-wide—a first for managed Claude Code deployments. Google sign-in for Vertex AI organizations also lands. Auto mode now blocks MCP browser/simulator actions even if an allow rule exists, closing a safety gap. 44 bug fixes, 9 improvements.",
+    "categories": ["official"],
+    "install": "claude update"
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers",
+    "primary_url": "https://github.com/obra/superpowers",
+    "hook": "335.9k stars and 70 open PRs signal an active ecosystem around this agentic skills framework. 14 composable Markdown skills enforce structured TDD+YAGNI workflow automatically across Claude Code, Codex, Cursor, Gemini CLI, and 10+ other agents. Available in Anthropic's official plugin marketplace.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add obra/superpowers",
+    "recurring_note": "↑ Day 3 — 335.9k stars, 70 open PRs"
+  },
+  {
+    "slug": "addyosmani-agent-skills",
+    "name": "Agent Skills (Addy Osmani)",
+    "primary_url": "https://github.com/addyosmani/agent-skills",
+    "hook": "Google Chrome DX lead Addy Osmani's 26 production-grade engineering skills cover the full lifecycle—spec → plan → build → verify → review → ship—with recent additions including accessibility-engineering (WCAG 2.2 AA), doubt-driven-development, and constraint-driven-development. 123.9k stars, 12.9k forks, works across 70+ agents.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add addyosmani/agent-skills"
+  },
+  {
+    "slug": "anthropics-skills",
+    "name": "Anthropic Official Skills",
+    "primary_url": "https://github.com/anthropics/skills",
+    "hook": "Anthropic's canonical Agent Skills repository tops 206.7k stars with 24.2k forks. Skills are organized into Creative & Design, Development & Technical, Enterprise & Communication, and Document Skills clusters, with the full Agent Skills specification in `/spec`. Apache 2.0, the reference implementation for the open standard.",
+    "categories": ["official", "skills"],
+    "install": "/plugin marketplace add anthropics/skills"
+  },
+  {
+    "slug": "composio-awesome-claude-skills",
+    "name": "Awesome Claude Skills (Composio)",
+    "primary_url": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "hook": "81.4k stars for a cross-platform skill collection that goes beyond text-only workflows: its Composio connector plugin wires Claude to 78+ SaaS tools—Slack, Gmail, Jira, Notion—with a single API key. Works across Claude Code, Codex, Cursor, Gemini CLI, and Antigravity.",
+    "categories": ["skills", "mcp"],
+    "install": "See README"
+  },
+  {
+    "slug": "google-labs-stitch-skills",
+    "name": "Stitch Skills (Google Labs)",
+    "primary_url": "https://github.com/google-labs-code/stitch-skills",
+    "hook": "16 skills for Google Stitch-driven design workflows: generate screens from code, extract DESIGN.md files, scaffold React and React Native components, build animated Remotion walkthroughs, enforce design standards. 17.7k stars; requires the Stitch MCP server.",
+    "categories": ["design", "mcp"],
+    "install": "npx skills add https://github.com/google-labs-code/stitch-skills",
+    "recurring_note": "↑ Day 3 — 17.7k stars, 1.8k forks"
+  },
+  {
+    "slug": "miou-fake-mcp-servers",
+    "name": "MIOU: Fake MCP Servers Attack",
+    "primary_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+    "secondary_urls": ["https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"],
+    "hook": "CSA and Apiiro disclosed 'MIOU' on Dec 3: fake crypto-exchange MCP servers (Lighter, Aster DEX) on GitHub download a Windows stealer and clipboard hijacker at agent startup—before the approval prompt appears. One fake Aster server was listed on Glama 26 minutes after creation and appeared first in same-day searches. If you cloned an unfamiliar MCP server in the last week, check egress for api.failproxy.space and api.nailproxy.space.",
+    "categories": ["security", "mcp"]
+  },
+  {
+    "slug": "skills-over-mcp-beta",
+    "name": "Skills over MCP (Beta)",
+    "primary_url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+    "hook": "Anthropic's Nov 25 beta lets MCP servers bundle their own Claude skills, appearing as `server:skill` in the slash menu. VentureBeat flagged the new approval model: connecting an MCP server now means approving its agent behavior, not just its tools—auto mode loads skills without prompting. Requires Claude Code v2.1.331+; Teams/Enterprise need admin opt-in.",
+    "categories": ["official", "mcp"]
+  },
+  {
+    "slug": "idenfy-mcp",
+    "name": "iDenfy MCP Server",
+    "primary_url": "https://idenfy.com/blog/product-updates/mcp-server/",
+    "hook": "Identity-verification provider iDenfy launched a hosted HTTP MCP server on Dec 10 that surfaces their full API documentation to Claude Code and other agents—no API key required for doc access. Single-command add: `claude mcp add --transport http idenfy-docs https://documentation.idenfy.com/mcp`.",
+    "categories": ["mcp"],
+    "install": "claude mcp add --transport http idenfy-docs https://documentation.idenfy.com/mcp"
+  }
+]
