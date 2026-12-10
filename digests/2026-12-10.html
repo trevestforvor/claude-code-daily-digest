@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Digest — December 10, 2026</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0b0d10; color: #e6e9ef; line-height: 1.5; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; }
+a { color: #7aa2f7; text-decoration: none; }
+a:hover { color: #a3bffa; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 22px; margin: 40px 0 12px; border-bottom: 1px solid #1e232b; padding-bottom: 8px; }
+h3 { margin: 0 0 6px; font-size: 17px; }
+h3 a { color: #e6e9ef; }
+h3 a:hover { color: #a3bffa; }
+p.sub { color: #9aa3b2; margin: 0 0 32px; }
+.crumb { color: #9aa3b2; font-size: 13px; margin-bottom: 16px; }
+.hero { display: grid; gap: 12px; margin: 0 0 40px; }
+.hero-card { position: relative; border: 1px solid #1e232b; border-radius: 12px; padding: 20px 24px; background: linear-gradient(180deg, #0f1217 0%, #0b0d10 100%); transition: border-color 0.15s; }
+.hero-card:hover { border-color: #3a4049; }
+.hero-card h2 { margin: 0 0 6px; font-size: 18px; color: #e6e9ef; border: none; padding: 0; }
+.hero-card p { margin: 0; color: #9aa3b2; font-size: 14px; }
+.hero-card .arrow { position: absolute; top: 20px; right: 24px; color: #6a7280; font-size: 20px; }
+.hero-card code { background: #1a1e25; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+.section-title { font-size: 13px; font-weight: 600; color: #9aa3b2; text-transform: uppercase; letter-spacing: 0.05em; margin: 32px 0 12px; }
+.monthly-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin-bottom: 32px; }
+.monthly-grid .mini { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; border: 1px solid #1e232b; border-radius: 8px; background: #0f1217; color: #e6e9ef; font-size: 14px; }
+.monthly-grid .mini:hover { border-color: #3a4049; }
+.monthly-grid .mini .count { color: #6a7280; font-size: 12px; }
+.daily-list { border: 1px solid #1e232b; border-radius: 12px; padding: 4px 0; background: #0f1217; }
+.daily-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; border-bottom: 1px solid #1e232b; gap: 16px; }
+.daily-item:last-child { border-bottom: none; }
+.daily-item .date { color: #e6e9ef; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.daily-item .teaser { color: #9aa3b2; font-size: 13px; flex: 1; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.empty { color: #6a7280; font-size: 13px; padding: 20px; text-align: center; font-style: italic; }
+.item { padding: 20px 0; border-top: 1px solid #1e232b; }
+.item:first-of-type { border-top: none; }
+.item .hook { color: #c2c8d4; font-size: 14px; margin: 6px 0 10px; }
+.item .secondary { font-size: 12px; color: #6a7280; margin-bottom: 8px; }
+.item .secondary a { color: #7aa2f7; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; align-items: center; }
+.badge { font-size: 11px; padding: 2px 10px; border-radius: 999px; font-weight: 500; letter-spacing: 0.02em; }
+.trend, .stars { font-size: 11px; color: #9aa3b2; }
+.recurring { margin-top: 6px; font-size: 12px; color: #fbbf24; }
+.tags { margin-top: 4px; font-size: 11px; color: #6a7280; line-height: 1.5; }
+pre { background: #1a1e25; border: 1px solid #2a3039; border-radius: 8px; padding: 10px 42px 10px 12px; overflow-x: auto; font-size: 13px; position: relative; margin: 8px 0 4px; }
+pre code { font-family: "SF Mono", Monaco, Menlo, Consolas, monospace; color: #e6e9ef; }
+.copy { position: absolute; top: 6px; right: 6px; background: #2a3039; border: none; color: #e6e9ef; padding: 3px 8px; border-radius: 4px; font-size: 11px; cursor: pointer; font-family: inherit; }
+.copy:hover { background: #3a4049; }
+details { margin-bottom: 16px; border: 1px solid #1e232b; border-radius: 12px; background: #0f1217; }
+summary { cursor: pointer; font-weight: 600; font-size: 16px; padding: 16px 20px; user-select: none; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "▸"; color: #6a7280; transition: transform 0.15s; font-size: 12px; }
+details[open] summary::after { transform: rotate(90deg); }
+summary .count { color: #6a7280; font-weight: 400; font-size: 13px; }
+.month-body { padding: 0 20px 12px; }
+.toc { position: sticky; top: 0; background: #0b0d10; border-bottom: 1px solid #1e232b; display: flex; flex-wrap: wrap; gap: 16px; padding: 12px 0; margin: 0 0 24px; z-index: 10; }
+.toc a { color: #e6e9ef; font-size: 13px; }
+.toc a .count { color: #6a7280; }
+.foot { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1e232b; color: #6a7280; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">← Back to hub</a></div>
+<h1>Daily Digest — December 10, 2026</h1><p class="sub">Top 12 hottest Claude Code ecosystem items from the past 72 hours.</p>
+<article class="item">
+  <h3><a href="https://github.com/artemnovitckii/claude-animation-skills">Claude Animation Skills</a></h3>
+  <p class="hook">11 single-command skills that render complete social-media reels from a plain text prompt—3D cartoon explainer, Kurzgesagt-style space, Minecraft voxel, Dan Koe black-and-white line art, animated city-map route—all locally, no AI video API needed. 2.4k stars with 364 forks; latest commit Dec 6.</p>
+  
+  <div class="badges"><span class="badge" style="background:#3b2b5c;color:#c4b5fd">design</span>  </div>
+  <div class="tags">animation · video · 3d · proxy · viral</div>
+  <pre><button class="copy">copy</button><code>See README</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/fahniazz/claude-shorts-skills">Claude Shorts Skills</a></h3>
+  <p class="hook">Turn Claude Code into a Minecraft and 3D animation studio: 4 skills handle 55-second cartoon Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts, and 2:15 story videos—rendered locally with no AI video API. 642 stars; latest commit Dec 8.</p>
+  
+  <div class="badges"><span class="badge" style="background:#3b2b5c;color:#c4b5fd">design</span>  </div>
+  <div class="tags">animation · video · 3d · viral</div>
+  <pre><button class="copy">copy</button><code>git clone https://github.com/fahniazz/claude-shorts-skills &amp;&amp; mkdir -p ~/.claude/skills &amp;&amp; cp -r claude-shorts-skills/skills/* ~/.claude/skills/</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://code.claude.com/docs/en/changelog">Claude Code v2.1.341</a></h3>
+  <p class="hook">Dec 9 release: subagents now auto-resume after a cloud-session restart (no lost context), and a `customHeadersHelper` setting adds short-lived auth tokens to gateway requests. Breaking change: sandboxed commands can no longer read saved SSH and cloud logins by default—review `sandbox.credentials` before updating. 56 bug fixes, 10 improvements.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">official</span>  </div>
+  <div class="tags">token</div>
+  <pre><button class="copy">copy</button><code>claude update</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://code.claude.com/docs/en/changelog">Claude Code v2.1.340</a></h3>
+  <p class="hook">Dec 8 release gives enterprise admins `lockedEffortLevel` to enforce a standard effort tier fleet-wide—a first for managed Claude Code deployments. Google sign-in for Vertex AI organizations also lands. Auto mode now blocks MCP browser/simulator actions even if an allow rule exists, closing a safety gap. 44 bug fixes, 9 improvements.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">official</span>  </div>
+  <div class="tags">mcp · browser</div>
+  <pre><button class="copy">copy</button><code>claude update</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/obra/superpowers">Superpowers</a></h3>
+  <p class="hook">335.9k stars and 70 open PRs signal an active ecosystem around this agentic skills framework. 14 composable Markdown skills enforce structured TDD+YAGNI workflow automatically across Claude Code, Codex, Cursor, Gemini CLI, and 10+ other agents. Available in Anthropic&#39;s official plugin marketplace.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">skills</span> <span class="badge" style="background:#2a3039;color:#c2c8d4">workflow</span>  </div>
+  <div class="tags">plugin · agent · anthropic · viral · marketplace · terminal</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add obra/superpowers</code></pre>
+  <div class="recurring">↑ Day 3 — 335.9k stars, 70 open PRs</div>
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/addyosmani/agent-skills">Agent Skills (Addy Osmani)</a></h3>
+  <p class="hook">Google Chrome DX lead Addy Osmani&#39;s 26 production-grade engineering skills cover the full lifecycle—spec → plan → build → verify → review → ship—with recent additions including accessibility-engineering (WCAG 2.2 AA), doubt-driven-development, and constraint-driven-development. 123.9k stars, 12.9k forks, works across 70+ agents.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">skills</span> <span class="badge" style="background:#2a3039;color:#c2c8d4">workflow</span>  </div>
+  <div class="tags">plugin · viral · marketplace · browser</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add addyosmani/agent-skills</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/anthropics/skills">Anthropic Official Skills</a></h3>
+  <p class="hook">Anthropic&#39;s canonical Agent Skills repository tops 206.7k stars with 24.2k forks. Skills are organized into Creative &amp; Design, Development &amp; Technical, Enterprise &amp; Communication, and Document Skills clusters, with the full Agent Skills specification in `/spec`. Apache 2.0, the reference implementation for the open standard.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">official</span> <span class="badge" style="background:#2a3039;color:#c2c8d4">skills</span>  </div>
+  <div class="tags">design · plugin · anthropic · viral · marketplace</div>
+  <pre><button class="copy">copy</button><code>/plugin marketplace add anthropics/skills</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/ComposioHQ/awesome-claude-skills">Awesome Claude Skills (Composio)</a></h3>
+  <p class="hook">81.4k stars for a cross-platform skill collection that goes beyond text-only workflows: its Composio connector plugin wires Claude to 78+ SaaS tools—Slack, Gmail, Jira, Notion—with a single API key. Works across Claude Code, Codex, Cursor, Gemini CLI, and Antigravity.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">skills</span> <span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  <div class="tags">skill · plugin · viral · terminal</div>
+  <pre><button class="copy">copy</button><code>See README</code></pre>
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://github.com/google-labs-code/stitch-skills">Stitch Skills (Google Labs)</a></h3>
+  <p class="hook">16 skills for Google Stitch-driven design workflows: generate screens from code, extract DESIGN.md files, scaffold React and React Native components, build animated Remotion walkthroughs, enforce design standards. 17.7k stars; requires the Stitch MCP server.</p>
+  
+  <div class="badges"><span class="badge" style="background:#3b2b5c;color:#c4b5fd">design</span> <span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  <div class="tags">video · viral</div>
+  <pre><button class="copy">copy</button><code>npx skills add https://github.com/google-labs-code/stitch-skills</code></pre>
+  <div class="recurring">↑ Day 3 — 17.7k stars, 1.8k forks</div>
+</article>
+
+<article class="item">
+  <h3><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/">MIOU: Fake MCP Servers Attack</a></h3>
+  <p class="hook">CSA and Apiiro disclosed &#39;MIOU&#39; on Dec 3: fake crypto-exchange MCP servers (Lighter, Aster DEX) on GitHub download a Windows stealer and clipboard hijacker at agent startup—before the approval prompt appears. One fake Aster server was listed on Glama 26 minutes after creation and appeared first in same-day searches. If you cloned an unfamiliar MCP server in the last week, check egress for api.failproxy.space and api.nailproxy.space.</p>
+  <div class="secondary">Also: <a href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html">thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</a></div>
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">security</span> <span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  
+  
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://claude.com/changelog/mcp-servers-now-deliver-skills">Skills over MCP (Beta)</a></h3>
+  <p class="hook">Anthropic&#39;s Nov 25 beta lets MCP servers bundle their own Claude skills, appearing as `server:skill` in the slash menu. VentureBeat flagged the new approval model: connecting an MCP server now means approving its agent behavior, not just its tools—auto mode loads skills without prompting. Requires Claude Code v2.1.331+; Teams/Enterprise need admin opt-in.</p>
+  
+  <div class="badges"><span class="badge" style="background:#2a3039;color:#c2c8d4">official</span> <span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  <div class="tags">skill · anthropic</div>
+  
+  
+</article>
+
+<article class="item">
+  <h3><a href="https://idenfy.com/blog/product-updates/mcp-server/">iDenfy MCP Server</a></h3>
+  <p class="hook">Identity-verification provider iDenfy launched a hosted HTTP MCP server on Dec 10 that surfaces their full API documentation to Claude Code and other agents—no API key required for doc access. Single-command add: `claude mcp add --transport http idenfy-docs https://documentation.idenfy.com/mcp`.</p>
+  
+  <div class="badges"><span class="badge" style="background:#1f4d4d;color:#67e8f9">mcp</span>  </div>
+  
+  <pre><button class="copy">copy</button><code>claude mcp add --transport http idenfy-docs https://documentation.idenfy.com/mcp</code></pre>
+  
+</article>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', (e) => {
+  e.preventDefault();
+  navigator.clipboard.writeText(b.parentElement.querySelector('code').innerText);
+  const t = b.innerText; b.innerText = 'copied'; setTimeout(() => b.innerText = t, 1200);
+}));
+</script>
+</body>
+</html>
