@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "shanraisshan-claude-code-best-practice",
+    "name": "claude-code-best-practice (shanraisshan)",
+    "primary_url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "hook": "69.8k stars — 'from vibe coding to agentic engineering.' Covers subagents, commands, skills, workflows, hooks, MCP servers, and plugins in one place, with 84+ community tips on prompting and context management. Features multi-step pipelines (Research → Plan → Execute → Review → Ship) drawn from Superpowers, Spec Kit, and OpenSpec, plus cross-model workflows pairing Claude Code with Codex and Gemini. Updated Dec 11, 2026.",
+    "categories": ["workflow", "skills", "design"],
+    "install": "See README",
+    "recurring_note": "↑ 7 months strong — 69.8k stars, still at top of claude-code-skills topic"
+  },
+  {
+    "slug": "nutlope-hallmark",
+    "name": "Hallmark (Nutlope)",
+    "primary_url": "https://github.com/Nutlope/hallmark",
+    "hook": "69.5k stars — anti-AI-slop design skill for Claude Code, Cursor, and Codex. Ships 50 visual themes, browser-based linting across screen widths, and a fresh-context reviewer that checks for AI-generated patterns. The audit command scores any existing page against the anti-pattern list; redesign rebuilds structure while keeping copy; study learns from a screenshot or URL you admire. Reads recent project history so consecutive builds in the same project avoid repeating shapes.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add nutlope/hallmark -g",
+    "recurring_note": "↑ Day 5 — 69.5k stars, still the #1 design skill in the ecosystem"
+  },
+  {
+    "slug": "sickn33-agentic-awesome-skills",
+    "name": "Agentic Awesome Skills (sickn33)",
+    "primary_url": "https://github.com/sickn33/agentic-awesome-skills",
+    "hook": "51.3k stars, V22.1.0 — library of 3,434+ reusable agent skills for Claude Code, Codex, Cursor, and Gemini CLI. Organized into 12 specialist plugin categories (Web App Builder, Security Engineer, QA, DevOps, API Platform, SaaS Launch, and more), plus role-based bundles. AAS Core adds local catalog discovery and agent-selected skills. Updated Dec 11, 2026.",
+    "categories": ["skills", "workflow"],
+    "install": "See README"
+  },
+  {
+    "slug": "alchaincyf-nuwa-skill",
+    "name": "Nuwa Skill (alchaincyf)",
+    "primary_url": "https://github.com/alchaincyf/nuwa-skill",
+    "hook": "40.2k stars — meta-skill that distills how any person thinks. Give it a name and it handles research, extraction, and validation automatically, outputting a main SKILL.md, a case library, and a quotes library. Extracts five layers: speaking style, thinking frameworks, decision heuristics, anti-patterns/values, and stated limitations. Ships 13 person skills (public figures) and 1 topic skill with full research data. Updated Dec 10, 2026.",
+    "categories": ["skills"],
+    "install": "npx skills add alchaincyf/nuwa-skill"
+  },
+  {
+    "slug": "voltagent-awesome-agent-skills",
+    "name": "awesome-agent-skills (VoltAgent)",
+    "primary_url": "https://github.com/VoltAgent/awesome-agent-skills",
+    "hook": "38k stars — curated, human-vetted collection of 1,000+ agent skills from official developer teams: Anthropic, Microsoft, Vercel, Cloudflare, Stripe, and many others. Skills are organized by publisher, each with a one-line summary and source link. Maintainers describe it as 'hand-picked, not AI-slop generated.' Updated Dec 11, 2026.",
+    "categories": ["skills", "tools"],
+    "install": "See README",
+    "recurring_note": "↑ 7 months strong — 38k stars, Dec 11 update adds new official-team skills"
+  },
+  {
+    "slug": "elementalsouls-claude-bughunter",
+    "name": "Claude-BugHunter (elementalsouls)",
+    "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "hook": "37.5k stars — skill bundle for authorized bug bounty and red-team work. 85 skills and 16 slash commands covering 24 vulnerability classes, 681 disclosed-report patterns, enterprise identity and infrastructure attack matrices. Skills activate by topic when you describe the target in plain English. MIT + CC BY 4.0 licensed; built for authorized pentesting engagements.",
+    "categories": ["security", "skills"],
+    "install": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
+    "recurring_note": "↑ Day 4 — 37.5k stars, trending on GitHub weekly chart"
+  },
+  {
+    "slug": "agricidaniel-claude-seo",
+    "name": "claude-seo (AgriciDaniel)",
+    "primary_url": "https://github.com/AgricIDaniel/claude-seo",
+    "hook": "35.5k stars — universal SEO skill with 29 sub-skills and 20 specialist sub-agents running in parallel. Covers technical SEO, E-E-A-T, Schema.org, AI search (GEO/AEO) readiness, llms.txt, WebMCP, backlinks, local SEO, e-commerce, and international SEO. Integrates Google Search Console, PageSpeed, CrUX, and GA4 APIs. Generates PDF, HTML, and Excel reports. 5× star growth since first covered in May 2026.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add AgriciDaniel/claude-seo\n/plugin install claude-seo@agricidaniel-claude-seo\n/seo setup",
+    "recurring_note": "↑ 5× growth since May — 35.5k stars (was 6.6k in May 2026)"
+  },
+  {
+    "slug": "alchaincyf-huashu-design",
+    "name": "Huashu Design (alchaincyf)",
+    "primary_url": "https://github.com/alchaincyf/huashu-design",
+    "hook": "32.1k stars — HTML-native design skill for Claude Code, Codex, Cursor, and any agent. From one prompt, proposes six design directions and narrows to three before building. Ships 92 visual styles with previews, follows a brand-asset protocol that gathers official colors first, and runs a 6-dimension expert review. Exports MP4, GIF, PDF, and editable PPTX. Updated Dec 10, 2026.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add alchaincyf/huashu-design"
+  },
+  {
+    "slug": "jeffallan-claude-skills",
+    "name": "claude-skills (Jeffallan)",
+    "primary_url": "https://github.com/Jeffallan/claude-skills",
+    "hook": "12.7k stars — 72 specialized skills for full-stack developers across 12 categories: languages, backend/frontend frameworks, infrastructure, APIs, testing, DevOps, security, data/ML, and platform specialists. Features a spec-driven project workflow of 13 commands that takes tickets from tracker to merged PR. Ships tracker adapters for Jira, GitHub Issues, Linear, and text files. An intake command adopts an existing codebase by pinning current behavior as tests.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add jeffallan/claude-skills\n/plugin install fullstack-dev-skills@fullstack-dev-skills"
+  },
+  {
+    "slug": "mengto-skills",
+    "name": "Skills (MengTo)",
+    "primary_url": "https://github.com/MengTo/Skills",
+    "hook": "10.2k stars — 285 agent skills for designers and builders across 12 categories: 3D rendering, web design, game development, illustration, video editing, and workflows. Skills are plain SKILL.md files; each states when to use it, a procedure, and pitfalls to avoid. Works with Codex, Claude Code, and Cursor. Recently added skills visible in Dec 10, 2026 update.",
+    "categories": ["design", "skills"],
+    "install": "See README"
+  },
+  {
+    "slug": "alchaincyf-huashu-art-motion",
+    "name": "Huashu Art Motion (alchaincyf)",
+    "primary_url": "https://github.com/alchaincyf/huashu-art-motion",
+    "hook": "8.6k stars — animation skill with 35 art styles (oil painting, ukiyo-e, pixel art, neon noir, and more) and 9 narration styles, all driven by code. Each animation is generated from a single prompt; the skill picks style, pacing, and camera moves. Requires uv, ffmpeg, and Playwright Chromium. Updated Dec 11, 2026.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add alchaincyf/huashu-art-motion"
+  },
+  {
+    "slug": "florian-claude-code-ultimate-guide",
+    "name": "claude-code-ultimate-guide (FlorianBruniaux)",
+    "primary_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+    "hook": "7.7k stars, v3.47.0 — 430K+ lines updated daily. Covers agentic workflows, hooks, skills, MCP servers, security hardening, sandboxing, and enterprise governance. Ships a queryable guide MCP server installable in Claude Code or Codex. Includes runnable examples, knowledge quizzes, printable cheat sheets, and ebooks. Updated Dec 11, 2026.",
+    "categories": ["tools", "mcp"],
+    "install": "claude mcp add --scope user claude-code-guide -- npx -y claude-code-ultimate-guide-mcp@1.3.10"
+  },
+  {
+    "slug": "alchaincyf-darwin-skill",
+    "name": "Darwin Skill (alchaincyf)",
+    "primary_url": "https://github.com/alchaincyf/darwin-skill",
+    "hook": "7.3k stars, v3.0 — autonomous skill optimization loop for Claude Code. Each cycle: evaluate → improve → verify (independent agents run the new skill on real tasks) → blind judges compare outputs → keep or revert. A 9-dimension scoring rubric finds weak spots; held-out validation catches overfitting. A zero-token health check scans all skills for routing clarity, length, missing references, and exposed secrets. Only winning changes survive.",
+    "categories": ["cost", "skills"],
+    "install": "npx skills add alchaincyf/darwin-skill"
+  },
+  {
+    "slug": "claude-code-2-1-345",
+    "name": "Claude Code v2.1.345",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Released Dec 10, 2026. Resume failed or stopped workflows with `p` in /workflows (agents that finished don't rerun). Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) SSO via /login for Enterprise Admin Console orgs. /release-notes renamed to /changelog with search support. Plan mode now auto-decides whether to invoke Explore and Plan subagents. Also ships Shift-click text selection in fullscreen mode.",
+    "categories": ["anthropic", "workflow"],
+    "install": "claude update"
+  },
+  {
+    "slug": "epicgames-unreal-engine-skills",
+    "name": "Unreal Engine Skills (EpicGames)",
+    "primary_url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+    "hook": "2.1k stars — official Epic Games plugin that controls the Unreal Editor from Claude Code through MCP, with hundreds of tools across 30+ toolsets. Covers actors, Blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets, Gameplay Ability System, and automation testing. A SessionStart hook marks the workspace as an Unreal project so Claude uses Unreal conventions. Tool search is on by default to avoid context overload.",
+    "categories": ["skills", "mcp"],
+    "install": "/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official"
+  }
+]
