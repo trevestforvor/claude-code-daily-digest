@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "heydamir-unslop",
+    "name": "unslop (heydamir)",
+    "primary_url": "https://github.com/heydamir/unslop",
+    "hook": "29.4k stars, 2.0k forks — a Claude Code skill that takes vibecoded, AI-looking UI and redesigns it into something a designer would ship. Audits the screen for AI tells (purple gradients, glows, uneven spacing, emoji labels), proposes a direction, then rebuilds in passes: spacing → color → icons → copy → type → layout → motion. Works across React, Vue, Svelte, Next.js, Tailwind, and plain HTML/CSS. Invoke with /unslop.",
+    "categories": ["design", "skills"],
+    "install": "claude plugin install unslop --marketplace heydamir/unslop"
+  },
+  {
+    "slug": "thedotmack-claude-mem",
+    "name": "claude-mem (thedotmack)",
+    "primary_url": "https://github.com/thedotmack/claude-mem",
+    "hook": "119.2k stars, v16.1.0 — persistent agent memory that records every session through hooks and injects compressed summaries into later ones. Stores observations in SQLite and a Chroma vector store so memory survives restarts and new sessions. Supports Claude Code, Gemini CLI, OpenCode, Codex, OpenClaw, and Copilot out of the box. Memory injection starts on the second session in a project.",
+    "categories": ["skills", "tools"],
+    "install": "npx claude-mem install",
+    "recurring_note": "↑ Day 12 — 119.2k stars, v16.1.0 as of Nov 23"
+  },
+  {
+    "slug": "blader-humanizer",
+    "name": "humanizer (blader)",
+    "primary_url": "https://github.com/blader/humanizer",
+    "hook": "~64k stars — a single-file Claude Code skill that removes signs of AI-generated writing from any text, applying 35 rewrite patterns so the result reads naturally. MIT-licensed. Install takes one marketplace command.",
+    "categories": ["skills"],
+    "install": "/plugin marketplace add blader/humanizer",
+    "recurring_note": "↑ Day 18 — ~64k stars, still top of write-quality skills"
+  },
+  {
+    "slug": "claude-code-2-1-346",
+    "name": "Claude Code v2.1.346",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Released Dec 11, 2026. New sandbox.allowNewRepositories setting (macOS) lets sandboxed commands clone or create git repos inside a project. MCP tool results over 50,000 characters are now saved to a file instead of filling context (a tool can raise the limit with anthropic/maxResultSizeChars). `claude mcp get` now redacts secret header and env values. Added OTEL_LOG_SYSTEM_PROMPTS env var for trace spans. Exit code 1 when a skill can't build its prompt. Fixed 'Unknown skill' errors after Write/Edit saves a skill.",
+    "categories": ["anthropic", "cost"],
+    "install": "claude update"
+  },
+  {
+    "slug": "workload-authorization-grant",
+    "name": "Workload Authorization Grant",
+    "primary_url": "https://claude.com/blog/workload-authorization-grant",
+    "secondary_urls": ["https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/"],
+    "hook": "Published Dec 8, 2026 — Anthropic's open standard for giving AI agents a traceable identity and scoped access to external services. Built on OAuth; agents present a WAG token proving which user authorized them and what they may do. Submitted to IETF as draft-carleton-workload-authz-grant with co-authors from Anthropic, Okta, OpenAI, Ping Identity, and Defakto. Claude Tag has it in public beta; Claude Managed Agents in private beta. Developer docs at platform.claude.com.",
+    "categories": ["anthropic", "security"]
+  },
+  {
+    "slug": "cloudflare-skills",
+    "name": "Cloudflare Skills (official)",
+    "primary_url": "https://github.com/cloudflare/skills",
+    "hook": "Official Cloudflare skill collection with 25 skills for every part of the stack: Workers, R2, D1, KV, Durable Objects, Queues, Turnstile, Cloudflare One, Gateway, web performance, and three sandbox skill variants. Works with Claude Code, OpenCode, Codex, Cursor, VS Code Copilot, and Pi. The top-level cloudflare skill routes to the right sub-skill before you need to know which one you need.",
+    "categories": ["skills", "tools"],
+    "install": "/plugin marketplace add cloudflare/skills\n/plugin install cloudflare@cloudflare"
+  },
+  {
+    "slug": "firebase-agent-skills",
+    "name": "Firebase Agent Skills (official)",
+    "primary_url": "https://github.com/firebase/agent-skills",
+    "hook": "Official Firebase skill collection from Google, including firebase-security-rules-auditor — a red-team-first skill that actively tries to find bypass sequences in Firestore and Cloud Storage rules rather than assuming they're secure. Checks privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly checks. Outputs structured JSON. Also includes firestore-security-rules-auditor and other Firebase-specific skills.",
+    "categories": ["security", "skills"],
+    "install": "npx skills add firebase/agent-skills"
+  },
+  {
+    "slug": "wshobson-agents",
+    "name": "Agentic Plugin Marketplace (wshobson)",
+    "primary_url": "https://github.com/wshobson/agents",
+    "hook": "~42k stars — 94 plugins, 199 agents, 186 skills, and 103 commands authored once in Markdown and compiled to 7 coding harnesses: Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. CI regenerates and validates all adapters on every commit. Quick-start picks: python-development, javascript-typescript, developer-essentials, and security-scanning. MIT-licensed.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add wshobson/agents\n/plugin install python-development@claude-code-workflows",
+    "recurring_note": "↑ Day 20 — ~42k stars, 7-harness adapter now includes Pi"
+  },
+  {
+    "slug": "makenotion-claude-code-notion-plugin",
+    "name": "Notion Plugin for Claude Code (makenotion)",
+    "primary_url": "https://github.com/makenotion/claude-code-notion-plugin",
+    "hook": "Official Notion plugin with skills and an MCP server. notion-spec-to-implementation turns product or tech specs written in Notion into concrete, linked implementation tasks Claude can build from. Also ships notion-knowledge-capture, notion-meeting-intelligence, and notion-workspace-plugin (a full workspace-management suite). Listed in Anthropic's official plugin directory.",
+    "categories": ["skills", "workflow"],
+    "install": "/plugin marketplace add makenotion/claude-code-notion-plugin\n/plugin install notion-workspace-plugin@notion-plugin-marketplace"
+  },
+  {
+    "slug": "mohitagw15856-pm-claude-skills",
+    "name": "PM Claude Skills (mohitagw15856)",
+    "primary_url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "hook": "1.7k stars, v90.0.0 — 1,868 skills across 234 bundles for professional and business workflows: PRDs, postmortems, payroll checks, lease reviews, medical bills, morning briefings, cross-border legal documents (English + Chinese). Ships 21 skills purpose-built for always-on agents like Claude Duet. Includes a CLI, MCP server, REST API, and Python package. MIT-licensed and listed in Anthropic's plugin directory.",
+    "categories": ["skills", "workflow"],
+    "install": "npx pm-claude-skills add"
+  },
+  {
+    "slug": "hesreallyhim-awesome-claude-code",
+    "name": "Awesome Claude Code (hesreallyhim)",
+    "primary_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "hook": "52k+ stars — hand-curated index covering 30+ categories: skills, agents, status lines, developer tooling, plugins, alternative clients, remote control, notifications, voice I/O, security, testing, observability, and infrastructure. Maintained for quality and security over quantity; each entry has creation date, last commit, license, and star badges. Regularly refreshed with newly selected resources.",
+    "categories": ["tools"],
+    "install": "See README",
+    "recurring_note": "↑ Day 37 — 52k+ stars, still the most-used Claude Code reference index"
+  }
+]
