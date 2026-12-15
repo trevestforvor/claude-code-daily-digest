@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "cathrynlavery-diagram-design",
+    "name": "diagram-design (cathrynlavery)",
+    "primary_url": "https://github.com/cathrynlavery/diagram-design",
+    "hook": "Claude Code skill for editorial-quality HTML+SVG diagrams — self-contained files, no CDN dependencies, precision layouts. Trended to #1 on GitHub daily Dec 2 with +1,600 stars in one day; confirmed at 37k+ stars in a September snapshot. Compatible with Claude Code, Codex, and Pi.",
+    "categories": ["design", "skills"],
+    "install": "/plugin marketplace add cathrynlavery/diagram-design"
+  },
+  {
+    "slug": "vincentwei1021-video-shotcraft",
+    "name": "video-shotcraft (Vincentwei1021)",
+    "primary_url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "hook": "Turns Claude Code into a Remotion-based motion-design studio for promo and demo videos — 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench, and JianYing export. +1,182 stars this week per GhTrends Dec 14. Apache 2.0.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add Vincentwei1021/video-shotcraft"
+  },
+  {
+    "slug": "mankidev-antialgorithm",
+    "name": "antialgorithm (mankidev)",
+    "primary_url": "https://github.com/mankidev/antialgorithm",
+    "hook": "Claude Code skill that forces the model to name its statistically-safest first pick before departing from it — kills purple-gradient defaults at the prompt level. Ranked #1 new trending repo Dec 13, 2026. MIT, v1.0.0, ~1.4k stars.",
+    "categories": ["design", "skills"],
+    "install": "/plugin install antialgorithm --marketplace mankidev/antialgorithm"
+  },
+  {
+    "slug": "google-labs-stitch-skills",
+    "name": "Stitch Skills (google-labs-code)",
+    "primary_url": "https://github.com/google-labs-code/stitch-skills",
+    "hook": "Official Google Labs Agent Skills for the Stitch MCP server: stitch-design, stitch-build, and stitch-utilities bundles. Claude Code, Codex, and Pi adapters. Note: one aggregator flagged a potential prompt-injection risk in the upload-to-stitch skill — review before exposing to untrusted inputs.",
+    "categories": ["design", "mcp", "skills"],
+    "install": "npx skills add google-labs-code/stitch-skills"
+  },
+  {
+    "slug": "varghq-skills",
+    "name": "AI Video Skills (vargHQ)",
+    "primary_url": "https://github.com/vargHQ/skills",
+    "hook": "73+ agent skills for end-to-end AI video pipelines from within Claude Code: Seedance 2.5, Kling 4, Veo 3.1, ElevenLabs voice casting, scripting, shot design, and render-queue management. Companion: vargHQ/awesome-ai-video-agents index.",
+    "categories": ["design", "skills"],
+    "install": "npx skills add vargHQ/skills"
+  },
+  {
+    "slug": "sidharthrajaram-walle",
+    "name": "walle (sidharthrajaram)",
+    "primary_url": "https://github.com/sidharthrajaram/walle",
+    "hook": "macOS CLI that hunts disk exhaust from Claude Code and Codex sessions — learns from session records, targets dead git packs and orphaned caches. A-grade security scan (100/100) on Dec 5, 2026; no telemetry; all logs written to ~/.walle/.",
+    "categories": ["cost"],
+    "install": "npx -y skills add sidharthrajaram/walle --skill walle --agent claude-code"
+  },
+  {
+    "slug": "disler-pq-migrate",
+    "name": "post-quantum-cryptography-migrator (disler)",
+    "primary_url": "https://github.com/disler/post-quantum-cryptography-migrator",
+    "hook": "Claude Code skill (/pq-migrate) that audits SSH, curl, Python, Ruby, Bun, Tailscale, and OS defaults for pre-quantum cryptography and produces a scored action plan. Featured in IndyDevDan's Dec 14 video; 4+ community forks appeared the same week — strong viral cluster signal.",
+    "categories": ["skills", "security"],
+    "install": "See README",
+    "creator_buzz": ["@indydevdan"]
+  },
+  {
+    "slug": "wanshuiyin-aris",
+    "name": "ARIS — Auto Research In Sleep",
+    "primary_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "hook": "Autonomous ML research pipeline skill: idea-discovery → cross-model adversarial review loop (executor and reviewer are enforced to be from different model families) → paper draft. 20,866 GitHub stars; +52 on Dec 14. MIT-licensed.",
+    "categories": ["skills"],
+    "install": "npx skills add wanshuiyin/Auto-claude-code-research-in-sleep"
+  },
+  {
+    "slug": "claude-code-2-1-347",
+    "name": "Claude Code v2.1.347",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 14 release. /eval-builder (beta) tests /code-review against past buggy PRs and helps tune REVIEW.md rules; rm safety guard refuses home-dir or system-folder deletes; skills from MCP servers (beta) now on Bedrock/Vertex/Foundry; MCP tasks in forks and subagents. 3 breaking changes: CLAUDE_CONFIG_DIR no longer loads ~/.claude; stricter TLS CA; Bash(rm *) rules no longer cover xargs rm.",
+    "categories": ["anthropic"],
+    "install": "claude update"
+  },
+  {
+    "slug": "bradautomates-claude-video",
+    "name": "claude-video (bradautomates)",
+    "primary_url": "https://github.com/bradautomates/claude-video",
+    "hook": "Gives Claude Code a /watch command — yt-dlp + ffmpeg + Whisper pipeline that downloads, transcribes, and lets you query any video from within your terminal session. Reported at ~16k+ stars across aggregators.",
+    "categories": ["skills"],
+    "install": "See README"
+  },
+  {
+    "slug": "pratham-product-hunt-sprint",
+    "name": "product-hunt-launch-sprint (PrathamS1)",
+    "primary_url": "https://github.com/PrathamS1/product-hunt-launch-sprint",
+    "hook": "Cross-agent skill that uses the official Product Hunt MCP (mcp.producthunt.com) to read recent leaderboards, analyze hourly engagement curves, and write a LAUNCH_SPRINT.md playbook. Listed on Product Hunt Dec 10, 2026. Works with Claude Code, Codex, Antigravity, Cursor.",
+    "categories": ["skills", "mcp"],
+    "install": "See README"
+  },
+  {
+    "slug": "srgssr-agent-skills",
+    "name": "Agent Skills (SRGSSR)",
+    "primary_url": "https://github.com/SRGSSR/agent-skills",
+    "hook": "Official Swiss Broadcasting Corp (SRG SSR) agent skills: project-phase adapts agent behavior per dev stage (prototype/production/maintenance); work-journal keeps a per-branch terse log and handoff doc for agent-to-agent and agent-to-human resume. Enterprise provenance.",
+    "categories": ["skills", "workflow"],
+    "install": "See README"
+  },
+  {
+    "slug": "elementalsouls-claude-bughunter",
+    "name": "Claude-BugHunter (elementalsouls)",
+    "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "hook": "37.5k stars — skill bundle for authorized bug bounty and red-team work. 85 skills and 16 slash commands covering 24 vulnerability classes, 681 disclosed-report patterns, enterprise identity and infrastructure attack matrices. MIT + CC BY 4.0 licensed.",
+    "categories": ["security", "skills"],
+    "install": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
+    "recurring_note": "↑ Day 6 — still #2 on GitHub monthly trending Dec 14"
+  },
+  {
+    "slug": "hesreallyhim-awesome-claude-code",
+    "name": "Awesome Claude Code (hesreallyhim)",
+    "primary_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "hook": "52k+ stars — hand-curated index covering 30+ categories: skills, agents, status lines, developer tooling, plugins, alternative clients, remote control, notifications, voice I/O, security, testing, observability, and infrastructure. Maintained for quality over quantity.",
+    "categories": ["tools"],
+    "install": "See README",
+    "recurring_note": "↑ Day 39 — 52k+ stars, still the most-used Claude Code reference index"
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers (obra)",
+    "primary_url": "https://github.com/obra/superpowers",
+    "hook": "336k stars — the most-starred skills framework in the ecosystem. Modular, composable skills for development workflows, debugging, code review, and project management. Compatible with Claude Code, Codex, OpenCode, and Cursor.",
+    "categories": ["skills", "workflow"],
+    "install": "See README",
+    "recurring_note": "↑ Day 2 — 336k stars, #1 by star count ecosystem-wide"
+  }
+]
