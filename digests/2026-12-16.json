@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "wrong-nebula-sculta",
+    "name": "sculta (wrong-nebula)",
+    "primary_url": "https://github.com/wrong-nebula/sculta",
+    "hook": "Pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, MCP server, WASM, and Rust library in a single ~1.7 MB native binary. Replaces headless Blender for mesh modeling, boolean operations, and studio-preview in agent workflows. Reached 12.5k+ stars by Dec 14 week; GPL-3.0.",
+    "categories": ["design", "mcp"]
+  },
+  {
+    "slug": "nvlabs-nanolize",
+    "name": "nanolize (NVlabs)",
+    "primary_url": "https://github.com/NVlabs/nanolize",
+    "secondary_urls": ["https://arxiv.org/abs/2612.10354"],
+    "hook": "NVIDIA Research Claude Code plugin that rewrites an entire repo into a smaller 'nano' version — 45.3% average token reduction across 9 Python benchmarks, up to 99.2% for some repos, with 1,318/1,318 frozen behavior checks passing. Paper published arXiv Dec 7, 2026. Run: /nanolize:nanolize path/to/repo. Apache 2.0.",
+    "categories": ["cost", "tools"],
+    "install": "claude plugin marketplace add https://github.com/NVlabs/nanolize.git\nclaude plugin install nanolize@nanolize"
+  },
+  {
+    "slug": "mksglu-context-mode",
+    "name": "context-mode (mksglu)",
+    "primary_url": "https://github.com/mksglu/context-mode",
+    "hook": "MCP plugin that strips tool output from the context window before it reaches the model, claiming 99.96% byte reduction in a benchmark (1M bytes → 393 bytes). 121k npm downloads/month. Works with Claude Code, Claude Desktop, and other MCP clients. Pairs well with nanolize for two-layer token hygiene.",
+    "categories": ["cost", "mcp"],
+    "install": "/plugin marketplace add mksglu/context-mode\n/plugin install context-mode@context-mode"
+  },
+  {
+    "slug": "claude-code-2-1-348",
+    "name": "Claude Code v2.1.348",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 15 release. UserPromptSubmit hooks now receive attachments (file path for each image/doc sent with the prompt). CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP flag recovers a damaged ~/.claude.json from backup instead of exiting. VS Code tracks files changed by Bash in auto/bypass mode; Shift+Left text selection; Ctrl+] opens link under cursor. Breaking: auto memory no longer presents MEMORY.md as strict instructions — move strict rules to CLAUDE.md.",
+    "categories": ["anthropic"],
+    "install": "claude update"
+  },
+  {
+    "slug": "kkkkhazix-khazix-skills",
+    "name": "khazix-skills (KKKKhazix)",
+    "primary_url": "https://github.com/KKKKhazix/khazix-skills",
+    "hook": "7-skill pack gaining ~1,000 stars in the Dec 13–16 window (24k total). Standout skills: agent-cast (delegate work to a second local AI agent), leader (turns a vague idea into a full task book for unattended runs), aihot (pulls AI HOT's daily news via natural language — no API key). MIT licensed, works across Claude Code and 40 other runtimes.",
+    "categories": ["skills"],
+    "install": "/plugin marketplace add KKKKhazix/khazix-skills\n/plugin install khazix-skills@khazix-skills"
+  },
+  {
+    "slug": "okimesem1983-blender-ai-mcp-addon",
+    "name": "blender-ai-mcp-addon (okimesem1983)",
+    "primary_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "hook": "Blender add-on that embeds an AI chat assistant and exposes Blender scene tools as an MCP server for multi-agent workflows. 1.6k stars in the Dec 14 week — one of the highest new-repo gains that week. Companion piece to wrong-nebula/sculta for teams that need live Blender integration rather than a headless engine.",
+    "categories": ["design", "mcp"]
+  },
+  {
+    "slug": "qwinkletee-fastsh",
+    "name": "fastsh (QwinkleTee)",
+    "primary_url": "https://github.com/QwinkleTee/fastsh",
+    "hook": "Native Windows 10/11 MCP server + command runner in a single Rust .exe (~2k stars, Dec 14 week). Exposes run, run_batch, and session MCP tools; replaces the PowerShell/Git Bash shell layer for Claude Code and Claude Desktop on Windows. MIT licensed. Auto-detects supported agents and registers itself without touching existing MCP configs.",
+    "categories": ["mcp"],
+    "install": "See README"
+  },
+  {
+    "slug": "shanraisshan-claude-code-best-practice",
+    "name": "claude-code-best-practice (shanraisshan)",
+    "primary_url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "hook": "69k+ stars and +160 on Dec 16 alone — still gaining daily. Comprehensive CLAUDE.md patterns, agentic workflow recipes, and anti-vibe-coding heuristics distilled from large-scale Claude Code usage. CC0 (public domain). One of the most-forked Claude Code reference repos in the ecosystem.",
+    "categories": ["tools"],
+    "install": "See README",
+    "recurring_note": "↑ Day 4 — +160 stars today Dec 16, 69k+ total"
+  },
+  {
+    "slug": "forrestchang-andrej-karpathy-skills",
+    "name": "andrej-karpathy-skills (forrestchang)",
+    "primary_url": "https://github.com/forrestchang/andrej-karpathy-skills",
+    "hook": "205k stars — Addy-Osmani-tier community adoption. Packages Andrej Karpathy's publicly shared observations on LLM coding anti-patterns into a 65-line CLAUDE.md plus a named skill (karpathy-guidelines). One install injects the guidelines into every Claude Code session without touching your CLAUDE.md manually. MIT licensed.",
+    "categories": ["skills"],
+    "install": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@forrestchang"
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers (obra)",
+    "primary_url": "https://github.com/obra/superpowers",
+    "hook": "336k stars — the most-starred skills framework in the ecosystem. Modular, composable skills for development workflows, debugging, code review, and project management. Compatible with Claude Code, Codex, OpenCode, and Cursor.",
+    "categories": ["skills", "workflow"],
+    "install": "See README",
+    "recurring_note": "↑ Day 4 — 336k stars, #1 by star count ecosystem-wide"
+  },
+  {
+    "slug": "hesreallyhim-awesome-claude-code",
+    "name": "Awesome Claude Code (hesreallyhim)",
+    "primary_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "hook": "52k+ stars — hand-curated index covering 30+ categories: skills, agents, status lines, developer tooling, plugins, alternative clients, remote control, notifications, voice I/O, security, testing, observability, and infrastructure. Maintained for quality over quantity.",
+    "categories": ["tools"],
+    "install": "See README",
+    "recurring_note": "↑ Day 41 — 52k+ stars, still the most-used Claude Code reference index"
+  },
+  {
+    "slug": "elementalsouls-claude-bughunter",
+    "name": "Claude-BugHunter (elementalsouls)",
+    "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "hook": "37.5k stars — skill bundle for authorized bug bounty and red-team work. 85 skills and 16 slash commands covering 24 vulnerability classes, 681 disclosed-report patterns, enterprise identity and infrastructure attack matrices. MIT + CC BY 4.0 licensed.",
+    "categories": ["security", "skills"],
+    "install": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
+    "recurring_note": "↑ Day 7 — still #2 on GitHub monthly trending Dec 16"
+  }
+]
