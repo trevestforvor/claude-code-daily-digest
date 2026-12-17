@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "mengto-skills",
+    "name": "Skills (MengTo)",
+    "primary_url": "https://github.com/MengTo/Skills",
+    "hook": "301 agent skills for designers by Meng To (Design+Code) — covers web design (117 skills), 3D rendering (51), game dev (46), video editing (12), illustration (14), and more. Each skill is a Markdown folder with a SKILL.md that Codex, Claude Code, or Cursor loads before acting. Reached GitHub monthly trending Dec 17; MIT licensed.",
+    "categories": ["design", "skills"],
+    "install": "See README"
+  },
+  {
+    "slug": "arjun988-blender-skills",
+    "name": "blender-skills (arjun988)",
+    "primary_url": "https://github.com/arjun988/blender-skills",
+    "hook": "94 specialist Blender skills for AI coding agents — covers modeling, shaders, procedural geometry, rendering, game assets, and VFX. Uses the separate BlenderMCP add-on as the execution bridge; works with Claude Code, Cursor, Kiro, and Codex. Trending GitHub Dec 15-17; MIT licensed.",
+    "categories": ["design", "skills", "mcp"],
+    "install": "See README"
+  },
+  {
+    "slug": "kajisho5-ffmpeg-skill",
+    "name": "ffmpeg-skill (kajisho5)",
+    "primary_url": "https://github.com/kajisho5/ffmpeg-skill",
+    "hook": "42 FFmpeg-based video and audio tools packaged as a Claude Code skill + MCP server — trim, concat, transcode, extract audio, generate thumbnails, and more, all locally with no API keys required. Default MCP mode exposes 12 core tools; set FFMPEG_SKILL_MCP_FULL=1 for all 42. Trending GitHub Dec 16-17; MIT licensed.",
+    "categories": ["skills", "mcp"],
+    "install": "npx skills add kajisho5/ffmpeg-skill"
+  },
+  {
+    "slug": "claude-code-2-1-349",
+    "name": "Claude Code v2.1.349",
+    "primary_url": "https://code.claude.com/docs/en/changelog",
+    "hook": "Dec 16 release. MCP event subscriptions land as an opt-in beta (Pro, Max, Ultra; set CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1). Default subagent concurrency raised from 20 to 64 (32 on machines with ≤4 GB RAM). New Claude Platform plugin searches the Claude API docs from inside a session. Also adds CLAUDE_CODE_WEB_SEARCH_MODEL and limits /design-sync to Design System artifacts.",
+    "categories": ["anthropic"],
+    "install": "claude update"
+  },
+  {
+    "slug": "pingdotgg-t3code",
+    "name": "T3 Code (pingdotgg)",
+    "primary_url": "https://github.com/pingdotgg/t3code",
+    "hook": "Open-source control surface that lets you drive Claude Code and Codex CLI from your phone, tablet, or any other computer — the agent server runs on your machine, the mobile/web UI is the remote. 25k+ stars, been on GitHub Trending since April 2026 with multiple re-appearances. MIT licensed.",
+    "categories": ["tools"],
+    "install": "brew install --cask t3-code"
+  },
+  {
+    "slug": "elementalsouls-claude-bughunter",
+    "name": "Claude-BugHunter (elementalsouls)",
+    "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "hook": "Skill bundle for authorized bug bounty and red-team work. Grew from 85 to 87 skills and 16 to 17 slash commands across Dec 15-17. Covers 24 vulnerability classes, 681 disclosed-report patterns, and enterprise identity and infrastructure attack matrices. Still #2 on GitHub monthly trending Dec 17; MIT + CC BY 4.0.",
+    "categories": ["security", "skills"],
+    "install": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
+    "recurring_note": "↑ Day 8 — 87 skills & 17 slash commands; still #2 GitHub monthly trending Dec 17"
+  },
+  {
+    "slug": "shanraisshan-claude-code-best-practice",
+    "name": "claude-code-best-practice (shanraisshan)",
+    "primary_url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "hook": "71k+ stars and still gaining daily — comprehensive CLAUDE.md patterns, agentic workflow recipes, and anti-vibe-coding heuristics distilled from large-scale Claude Code usage. CC0 (public domain). One of the most-forked Claude Code reference repos in the ecosystem.",
+    "categories": ["tools"],
+    "install": "See README",
+    "recurring_note": "↑ Day 5 — 71k+ stars, still top-10 GitHub daily trending Dec 17"
+  },
+  {
+    "slug": "obra-superpowers",
+    "name": "Superpowers (obra)",
+    "primary_url": "https://github.com/obra/superpowers",
+    "hook": "336k stars — the most-starred skills framework in the ecosystem. Modular, composable skills for development workflows, debugging, code review, and project management. Compatible with Claude Code, Codex, OpenCode, and Cursor.",
+    "categories": ["skills", "workflow"],
+    "install": "See README",
+    "recurring_note": "↑ Day 5 — 336k stars, #1 by star count ecosystem-wide"
+  },
+  {
+    "slug": "hesreallyhim-awesome-claude-code",
+    "name": "Awesome Claude Code (hesreallyhim)",
+    "primary_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "hook": "52k+ stars — hand-curated index covering 30+ categories: skills, agents, status lines, developer tooling, plugins, alternative clients, remote control, notifications, voice I/O, security, testing, observability, and infrastructure. Maintained for quality over quantity.",
+    "categories": ["tools"],
+    "install": "See README",
+    "recurring_note": "↑ Day 42 — 52k+ stars, still the most-used Claude Code reference index"
+  }
+]
