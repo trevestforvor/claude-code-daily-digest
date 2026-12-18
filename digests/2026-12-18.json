@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "mksglu-context-mode",
+    "name": "context-mode",
+    "primary_url": "https://github.com/mksglu/context-mode",
+    "hook": "Local plugin that keeps tool output out of the context window via sandbox + SQLite FTS5 search, claiming 99% fewer bytes in context. 42.4k stars; works with Claude Code, Codex, Gemini CLI and more.",
+    "categories": [
+      "cost",
+      "plugin"
+    ],
+    "install": "See README",
+    "recurring_note": "\u2191 Still trending \u2014 featured Dec 16 and Dec 5"
+  },
+  {
+    "slug": "tielixir-blender-anything",
+    "name": "blender-anything",
+    "primary_url": "https://github.com/TiElixir/blender-anything",
+    "hook": "Agent skill: film a place on your phone and get it back in Blender at real scale; it measures first and labels its guesses. Created Dec 16 and already 826 stars.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "winklore-cartoon-shorts-kit",
+    "name": "cartoon-shorts-kit",
+    "primary_url": "https://github.com/WinkLore/cartoon-shorts-kit",
+    "hook": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world using three.js + Remotion, with example scene, character kit and PASS/FAIL checkers. 149 stars, created Dec 12.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "nexu-io-opentv",
+    "name": "OpenTV",
+    "primary_url": "https://github.com/nexu-io/opentv",
+    "hook": "Open-source Higgsfield/LibTV alternative with 200+ short-drama and motion-comic templates and remixable workflows for 20+ coding agents incl. Claude Code. 1,407 stars in 4 days.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "icodehq-icode-dive",
+    "name": "icode-dive",
+    "primary_url": "https://github.com/icodehq/icode-dive",
+    "hook": "Voice-first, local-first computer-use harness for Claude Code, Codex, Gemini CLI, Cursor and others, pitched as an open-source alternative to OpenAI Skydive. 561 stars, created Dec 15.",
+    "categories": [
+      "agent"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "a7s-ai-a7s-builder",
+    "name": "a7s-builder",
+    "primary_url": "https://github.com/A7s-AI/a7s-builder",
+    "hook": "Wish-driven, agent-native full-stack builder targeting Cloudflare Workers, D1, R2 and payments. MIT; 588 stars since Dec 14.",
+    "categories": [
+      "agent"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "trailhq-trail-code",
+    "name": "Trail-Code",
+    "primary_url": "https://github.com/trailhq/Trail-Code",
+    "hook": "Shared memory across Claude Code, Cursor and Codex: a map of your code plus your team's past decisions so agents resume where you left off. 11.8k stars.",
+    "categories": [
+      "cost",
+      "memory"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "mobile-next-mobile-mcp",
+    "name": "mobile-mcp",
+    "primary_url": "https://github.com/mobile-next/mobile-mcp",
+    "hook": "MCP server letting agents drive iOS/Android simulators, emulators and real devices. 11.4k stars, active this week.",
+    "categories": [
+      "mcp"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "czlonkowski-n8n-mcp",
+    "name": "n8n-mcp",
+    "primary_url": "https://github.com/czlonkowski/n8n-mcp",
+    "hook": "MCP server for Claude and other assistants to build, edit, validate and test n8n workflows. 23.4k stars, pushed this week.",
+    "categories": [
+      "mcp"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "dayuanjiang-next-ai-draw-io",
+    "name": "next-ai-draw-io",
+    "primary_url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "hook": "Create and edit draw.io diagrams by chatting; web, desktop and an MCP server for Claude Code. 37.6k stars.",
+    "categories": [
+      "design",
+      "mcp"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "grimesprg-paper-review-and-digest",
+    "name": "Paper-Review-And-Digest",
+    "primary_url": "https://github.com/grimesprg/Paper-Review-And-Digest",
+    "hook": "Two Claude Code skills for reading a paper: /paper-review (deterministic GRADE appraisal with CrossRef check) and /paper-digest. 50 stars, created Dec 15.",
+    "categories": [
+      "skill"
+    ],
+    "install": "See README"
+  }
+]
