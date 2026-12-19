@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "leonxlnx-cinetic",
+    "name": "Cinetic v3",
+    "primary_url": "https://github.com/Leonxlnx/cinetic",
+    "hook": "MIT-licensed skill that generates editable 1080p60 launch films from Claude Code or Codex; v3 shipped Dec 16 (DEV Community write-up). Needs Python 3.10+ and FFmpeg for local rendering.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+  },
+  {
+    "slug": "web-casa-divemakeup",
+    "name": "DiveMakeUp",
+    "primary_url": "https://github.com/web-casa/divemakeup",
+    "hook": "Open-source ~30 MB Go voice-driven computer-use harness for macOS, Windows and Linux, ~977 stars within a day of creation (Dec 17). Part of a wave of open Skydive alternatives.",
+    "categories": [
+      "agent",
+      "tool"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "immersive-section-skill",
+    "name": "Immersive Section Skill",
+    "primary_url": "https://github.com/DanteboIz420/immersive-section-skill",
+    "hook": "Free skill that turns one reference image and a rough idea into a 3D scroll-driven website; ~180 stars, created Dec 18.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "awesome-tested-design-skills",
+    "name": "Awesome Tested Design Skills",
+    "primary_url": "https://github.com/komako-workshop/awesome-tested-design-skills",
+    "hook": "Curated list of 807+ open-source UI, frontend, motion, 3D and video skills for Claude Code, Cursor and Codex; created Dec 14.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "pixel-barista",
+    "name": "Pixel Barista",
+    "primary_url": "https://github.com/cayden970207/pixel-barista",
+    "hook": "Curated compilation of studio-grade pixel-art game agent skills, shaders and assets; ~145 stars, created Dec 17.",
+    "categories": [
+      "design",
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "gamedev-craft",
+    "name": "Gamedev Craft",
+    "primary_url": "https://github.com/ndragun92/gamedev-craft",
+    "hook": "Practical game-development skills and guidelines for AI coding agents, distilled from shipped games; ~202 stars, created Dec 17.",
+    "categories": [
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "senior-fde",
+    "name": "Senior FDE",
+    "primary_url": "https://github.com/Harrypatria/senior-fde",
+    "hook": "11 Agent Skills aimed at stopping coding agents from writing premature, hallucinated code; works with Claude, Cursor, Codex, Gemini. ~68 stars.",
+    "categories": [
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "creator-distill",
+    "name": "Creator Distill",
+    "primary_url": "https://github.com/n4wmachine/creator-distill",
+    "hook": "Distills a YouTube creator's channel into an updatable Markdown knowledge base for agents; ~152 stars, created Dec 15.",
+    "categories": [
+      "skill"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "paper-explainer",
+    "name": "Paper Explainer",
+    "primary_url": "https://github.com/kamal20122012/paper-explainer",
+    "hook": "Claude Code plugin that turns a research paper into a narrated, animated explainer video; ~42 stars.",
+    "categories": [
+      "plugin"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "zcar-statusline",
+    "name": "zcar-statusline",
+    "primary_url": "https://github.com/stepanowon/zcar-statusline",
+    "hook": "Claude Code statusline plugin with a KITT-style red scanner that reacts as token usage grows; ~24 stars.",
+    "categories": [
+      "cost",
+      "plugin"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "afar",
+    "name": "Afar",
+    "primary_url": "https://github.com/nk-batman21/afar",
+    "hook": "Open-source plugin to control Claude Code from your phone and let it use your signed-in Chrome, with approvals; ~23 stars.",
+    "categories": [
+      "plugin"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "rustify",
+    "name": "Rustify",
+    "primary_url": "https://github.com/erkamyaman/rustify",
+    "hook": "Port a function, CLI or HTTP server to Rust locally with your own AI and verify against the original; ~153 stars, created Dec 17.",
+    "categories": [
+      "tool"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "mobile-runner",
+    "name": "Mobile Runner",
+    "primary_url": "https://github.com/nassim-arifette/mobile-runner",
+    "hook": "Run Android and iPhone simulators side by side so you or your agent can test an app; ~35 stars, created Dec 18.",
+    "categories": [
+      "mcp",
+      "tool"
+    ],
+    "install": "See README"
+  }
+]
