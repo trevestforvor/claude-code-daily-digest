@@ -1,0 +1,135 @@
+[
+  {
+    "slug": "multi-model-cheat-codes",
+    "name": "Multi-Model Cheat Codes",
+    "primary_url": "https://github.com/51bodila/multi-model-cheat-codes",
+    "hook": "~110 stars within days of creation (Dec 18). Pitches multi-model agent setups: a top Claude/GPT/Gemini model plans while cheaper models do the work, aimed at cutting spend.",
+    "categories": [
+      "cost"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "sleepytoken",
+    "name": "SleepyToken",
+    "primary_url": "https://github.com/erkamyaman/sleepytoken",
+    "hook": "~2,320 stars. Spends leftover AI tokens overnight turning ideas in your notes into projects; recently pushed (Dec 8 creation).",
+    "categories": [
+      "cost"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "fast-anything",
+    "name": "Fast Anything",
+    "primary_url": "https://github.com/EL4CTEO/fast-anything",
+    "hook": "~8,029 stars, created Nov 21 and still actively pushed. Finds what's slow, tests a fix in a private copy and proves time saved with diff and memory cost; CLI, MCP server and plugin.",
+    "categories": [
+      "mcp",
+      "plugin"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "explainer-video",
+    "name": "Explainer Video",
+    "primary_url": "https://github.com/doorlessai/explainer-video",
+    "hook": "~4,277 stars. Skill that recreates the visual styles of 100+ YouTube 3D/animation channels in pure Three.js and Canvas code, with $0 AI video cost.",
+    "categories": [
+      "design"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "iris",
+    "name": "Iris",
+    "primary_url": "https://github.com/JLSteenwyk/iris",
+    "hook": "~147 stars in 2 days. 17 open-source agent skills for Claude Code and Codex for scientific plots, figures, graphical abstracts and infographics.",
+    "categories": [
+      "design"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "nb3-pixel-scene-craft",
+    "name": "NB3 Pixel Scene Craft",
+    "primary_url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+    "hook": "~223 stars (created Dec 17). Turns 3D greyboxes or 2D layouts into hand-pixeled 2:1 isometric game scenes via agent skills.",
+    "categories": [
+      "design"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "ink-in-motion",
+    "name": "Ink in Motion",
+    "primary_url": "https://github.com/andyhuo520/ink-in-motion",
+    "hook": "~105 stars. Skill for short films of Chinese crafts (ink, porcelain, embroidery, paper cutting) with 20 sample films and bilingual guide.",
+    "categories": [
+      "design"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "chalk-it-up",
+    "name": "Chalk It Up",
+    "primary_url": "https://github.com/baala3/chalk-it-up",
+    "hook": "~12 stars, new Dec 19. Skill that lets your coding agent explain things aloud while drawing them on a whiteboard.",
+    "categories": [
+      "design"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "safe-anything",
+    "name": "Safe Anything",
+    "primary_url": "https://github.com/erkamyaman/safe-anything",
+    "hook": "~1,329 stars. Security reviewer for code and AI agents: 110 rules, 9 languages, 15 lockfile formats; MCP server, Claude Code plugin and GitHub Action.",
+    "categories": [
+      "mcp",
+      "plugin"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "owlr-ai",
+    "name": "Owlr",
+    "primary_url": "https://github.com/JJordan0C/owlr-ai",
+    "hook": "~1,060 stars. Watch Claude Code and Codex edit code live in VS Code, with every edit replayed and grouped per prompt.",
+    "categories": [
+      "tooling"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "pretrain-index",
+    "name": "Pretrain Index",
+    "primary_url": "https://github.com/Sudhendra/pretrain-index",
+    "hook": "~377 stars (created Dec 19). Markdown-first pre-training knowledge base with REST API and MCP interface; 354 specs, 1,104 live-verified sources.",
+    "categories": [
+      "mcp"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "sculta-rattle",
+    "name": "Sculta",
+    "primary_url": "https://github.com/ShuaixinHuang/sculta-rattle",
+    "hook": "~129 stars (created Dec 19). Open-source 3D modeling engine; AI assistants use MCP to design parametric parts and check assemblies for interference.",
+    "categories": [
+      "mcp",
+      "design"
+    ],
+    "install": "See README"
+  },
+  {
+    "slug": "donewell",
+    "name": "Donewell",
+    "primary_url": "https://github.com/itailiors/donewell",
+    "hook": "~9 stars, new Dec 19. Claude Code setup that won't say done until checked: brief before edits, proof before done, handoffs for long sessions.",
+    "categories": [
+      "workflow"
+    ],
+    "install": "See README"
+  }
+]
